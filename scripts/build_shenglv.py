@@ -294,6 +294,31 @@ def lesson_page(d, svg):
 """
 
 
+def embed(no):
+    """把朗诵 mp3 内嵌进页面（base64），手机断网也能播。"""
+    import base64, glob
+    hits = glob.glob(os.path.join(ROOT, "音频", f"第{no:03d}课-*-朗诵.mp3"))
+    page = os.path.join(DOCS, f"lesson{no:03d}.html")
+    if not hits or not os.path.exists(page):
+        return False
+    b64 = base64.b64encode(open(hits[0], "rb").read()).decode()
+    html = open(page, encoding="utf-8").read()
+    if "data:audio/mpeg;base64" in html:
+        return True
+    html = html.replace('<audio preload="metadata"></audio>',
+                        f'<audio preload="metadata" src="data:audio/mpeg;base64,{b64}"></audio>')
+    open(page, "w", encoding="utf-8").write(html)
+    return "data:audio/mpeg;base64" in open(page, encoding="utf-8").read()
+
+
+def verify(no):
+    page = os.path.join(DOCS, f"lesson{no:03d}.html")
+    html = open(page, encoding="utf-8").read()
+    return dict(hero="lesson{0:03d}.jpg".format(no) in html,
+                audio="data:audio/mpeg;base64" in html,
+                score='class="tonefig"' in html)
+
+
 def build_lesson(d):
     phrases = phrases_of(clauses_of(d["lines"]), d["no"])
     svgpath = os.path.join(DOCS, "fig", f'线谱-{d["no"]:03d}.svg')
@@ -409,7 +434,8 @@ def main():
         d.setdefault("side", o["side"])
         d.setdefault("yun", o["yun"])
         build_lesson(d)
-        print("ok", d["no"], d["title"])
+        embed(d["no"])
+        print("ok", d["no"], d["title"], verify(d["no"]))
     index_page(lessons)
     plan_page(lessons)
     print("index:", len(lessons), "课 / 全卷", len(OUTLINE))
