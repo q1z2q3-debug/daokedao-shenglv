@@ -716,6 +716,162 @@ def fish(d, box):
                box[0] + (box[2] - box[0]) * 0.405, box[1] + (box[3] - box[1]) * 0.598], fill=INK + (220,))
 
 
+# ---------------- 四支用的小景 ----------------
+
+def tea_wine(d, box, wine=False):
+    line(d, box, [(0.12, 0.82), (0.88, 0.82)], col=INK2, w=1, a=140)
+    if wine:
+        # 酒壶：鼓腹、短流、提梁
+        ellipse(d, box, 0.47, 0.58, 0.13, 0.11, fill=(214, 198, 166), outline=INK, w=2, a=215)
+        poly(d, box, [(0.40, 0.46), (0.54, 0.46), (0.52, 0.40), (0.42, 0.40)],
+             fill=(206, 190, 158), outline=INK, w=2, a=210)
+        line(d, box, [(0.47, 0.40), (0.47, 0.34)], col=INK, w=3)
+        ellipse(d, box, 0.47, 0.33, 0.026, 0.014, fill=(206, 190, 158), outline=INK, w=2, a=210)
+        line(d, box, [(0.60, 0.54), (0.72, 0.46), (0.74, 0.44)], col=INK, w=3)
+        line(d, box, [(0.34, 0.54), (0.26, 0.60), (0.26, 0.70), (0.34, 0.68)], col=INK, w=3)
+        for k in range(3):
+            line(d, box, [(0.40, 0.55 + k * 0.04), (0.54, 0.55 + k * 0.04)], col=INK2, w=1, a=140)
+    else:
+        # 茶盏：敞口盏托，一盏清汤
+        poly(d, box, [(0.36, 0.50), (0.58, 0.50), (0.55, 0.68), (0.39, 0.68)],
+             fill=(238, 234, 220), outline=INK, w=2, a=215)
+        ellipse(d, box, 0.47, 0.50, 0.11, 0.045, fill=(232, 228, 212), outline=INK, w=2, a=215)
+        ellipse(d, box, 0.47, 0.50, 0.088, 0.032, fill=(196, 204, 176), outline=None, w=0, a=200)
+        poly(d, box, [(0.34, 0.68), (0.60, 0.68), (0.56, 0.74), (0.38, 0.74)],
+             fill=(222, 216, 200), outline=INK, w=2, a=210)
+        for k in range(3):
+            line(d, box, [(0.42 + k * 0.03, 0.44), (0.40 + k * 0.03, 0.30)], col=(206, 206, 198), w=1, a=80)
+
+
+def lark(d, box, x=0.5, y=0.5, col=(214, 190, 132)):
+    ellipse(d, box, x, y, 0.075, 0.05, fill=col, outline=INK, w=2, a=215)
+    ellipse(d, box, x + 0.07, y - 0.035, 0.028, 0.022, fill=col, outline=INK, w=2, a=215)
+    line(d, box, [(x + 0.095, y - 0.035), (x + 0.13, y - 0.03)], col=(190, 150, 100), w=2)
+    poly(d, box, [(x - 0.06, y), (x - 0.16, y - 0.06), (x - 0.14, y + 0.01)], fill=(186, 170, 128), outline=INK, w=1, a=200)
+    line(d, box, [(x, y + 0.05), (x, y + 0.10)], col=INK2, w=1, a=160)
+
+
+def lotus(d, box):
+    for k, (x, y, s) in enumerate([(0.36, 0.60, 1.0), (0.56, 0.52, 0.8), (0.70, 0.64, 0.7)]):
+        for j in range(5):
+            ang = math.pi * (j / 4) - math.pi
+            tipx = x + 0.10 * s * math.cos(ang) * 1.1
+            tipy = y - 0.10 * s - 0.04 * s * math.sin(abs(ang))
+            poly(d, box, [(x - 0.045 * s, y), (tipx, tipy), (x + 0.045 * s, y)],
+                 fill=(206, 150, 148), outline=INK, w=1, a=205)
+        ellipse(d, box, x, y + 0.02, 0.03 * s, 0.014 * s, fill=(222, 200, 140), outline=None, w=0, a=200)
+        line(d, box, [(x, y + 0.03), (x, 0.84)], col=(130, 150, 120), w=2)
+    for k, y in enumerate([0.74, 0.80]):
+        ellipse(d, box, 0.28 + k * 0.04, y, 0.10, 0.03, fill=(160, 182, 150), outline=None, w=0, a=180)
+
+
+def trellis(d, box):
+    for k, x in enumerate([0.30, 0.50, 0.70]):
+        line(d, box, [(x, 0.84), (x, 0.30)], col=(126, 110, 84), w=3)
+    for k, y in enumerate([0.38, 0.56, 0.74]):
+        line(d, box, [(0.20, y), (0.80, y)], col=(126, 110, 84), w=2)
+    random.seed(9)
+    for k in range(26):
+        x = 0.22 + 0.56 * random.random()
+        y = 0.30 + 0.50 * random.random()
+        for j in range(5):
+            ang = 2 * math.pi * j / 5
+            ellipse(d, box, x + 0.026 * math.cos(ang), y + 0.022 * math.sin(ang), 0.019, 0.017,
+                     fill=(246, 242, 232), outline=(196, 190, 176), w=1, a=225)
+
+
+def sword_play(d, box):
+    figure(d, box, 0.34, 0.58, 1.0, robe=WASH["grey"], hat=True)
+    line(d, box, [(0.48, 0.50), (0.78, 0.32)], col=(150, 158, 160), w=4)
+    line(d, box, [(0.50, 0.60), (0.60, 0.50)], col=INK, w=2)
+    line(d, box, [(0.48, 0.44), (0.30, 0.36)], col=INK2, w=2, a=150)
+
+
+def go_board(d, box):
+    poly(d, box, [(0.24, 0.60), (0.76, 0.60), (0.64, 0.78), (0.36, 0.78)],
+         fill=(214, 198, 164), outline=INK, w=2, a=210)
+    for k in range(6):
+        u = k / 5
+        line(d, box, [(0.26 + 0.48 * u, 0.61), (0.38 + 0.24 * u, 0.77)], col=INK2, w=1, a=150)
+        line(d, box, [(0.26 + 0.24 * u, 0.78), (0.76 - 0.24 * u, 0.61)], col=INK2, w=1, a=130)
+    for (x, y, c) in [(0.40, 0.66, INK), (0.50, 0.70, (222, 218, 206)), (0.58, 0.66, INK)]:
+        ellipse(d, box, x, y, 0.016, 0.011, fill=c, outline=INK, w=1, a=220)
+
+
+def ding(d, box):
+    poly(d, box, [(0.34, 0.52), (0.66, 0.52), (0.62, 0.72), (0.38, 0.72)],
+         fill=(176, 178, 168), outline=INK, w=2, a=215)
+    line(d, box, [(0.32, 0.52), (0.68, 0.52)], col=INK, w=2)
+    for side in (-1, 1):
+        line(d, box, [(0.50 + side * 0.16, 0.50), (0.50 + side * 0.20, 0.42)], col=INK, w=2)
+    for dx in (-0.09, 0.09):
+        line(d, box, [(0.50 + dx, 0.72), (0.50 + dx * 1.2, 0.82)], col=INK, w=3)
+    for k in range(3):
+        line(d, box, [(0.38, 0.58 + k * 0.05), (0.62, 0.58 + k * 0.05)], col=INK2, w=1, a=140)
+
+
+def stele(d, box):
+    poly(d, box, [(0.40, 0.84), (0.40, 0.40), (0.44, 0.34), (0.56, 0.34), (0.60, 0.40), (0.60, 0.84)],
+         fill=(204, 200, 188), outline=INK, w=2, a=215)
+    poly(d, box, [(0.34, 0.84), (0.66, 0.84), (0.62, 0.78), (0.38, 0.78)],
+         fill=(186, 182, 168), outline=INK, w=2, a=200)
+    for k in range(4):
+        line(d, box, [(0.44, 0.46 + k * 0.08), (0.56, 0.46 + k * 0.08)], col=INK2, w=1, a=170)
+
+
+def ge(d, box):
+    line(d, box, [(0.12, 0.82), (0.88, 0.82)], col=INK2, w=1, a=140)
+    line(d, box, [(0.30, 0.80), (0.74, 0.44)], col=(140, 120, 92), w=4)
+    poly(d, box, [(0.70, 0.40), (0.80, 0.30), (0.78, 0.44)], fill=(166, 168, 160), outline=INK, w=2, a=215)
+
+
+def armor(d, box):
+    line(d, box, [(0.14, 0.84), (0.86, 0.84)], col=INK2, w=1, a=140)
+    poly(d, box, [(0.34, 0.42), (0.66, 0.42), (0.62, 0.72), (0.38, 0.72)],
+         fill=(186, 190, 184), outline=INK, w=2, a=215)
+    for k in range(4):
+        line(d, box, [(0.36, 0.46 + k * 0.07), (0.64, 0.46 + k * 0.07)], col=INK2, w=1, a=170)
+    for side in (-1, 1):
+        poly(d, box, [(0.50 + side * 0.14, 0.42), (0.50 + side * 0.24, 0.46), (0.50 + side * 0.20, 0.60)],
+             fill=(176, 182, 176), outline=INK, w=2, a=200)
+    ellipse(d, box, 0.50, 0.38, 0.045, 0.032, fill=(206, 202, 190), outline=INK, w=2, a=215)
+
+
+def bird(d, box, col=(198, 172, 150), tail="fork"):
+    ellipse(d, box, 0.50, 0.52, 0.10, 0.055, fill=col, outline=INK, w=2, a=220)
+    ellipse(d, box, 0.60, 0.44, 0.042, 0.034, fill=col, outline=INK, w=2, a=220)
+    line(d, box, [(0.635, 0.44), (0.70, 0.43)], col=(196, 156, 104), w=2)
+    d.ellipse([box[0] + (box[2] - box[0]) * 0.598, box[1] + (box[3] - box[1]) * 0.432,
+               box[0] + (box[2] - box[0]) * 0.608, box[1] + (box[3] - box[1]) * 0.442], fill=INK + (230,))
+    poly(d, box, [(0.46, 0.50), (0.34, 0.40), (0.45, 0.46)], fill=col, outline=INK, w=2, a=205)
+    poly(d, box, [(0.54, 0.50), (0.62, 0.38), (0.57, 0.47)], fill=col, outline=INK, w=2, a=200)
+    if tail == "fork":
+        for side in (-1, 1):
+            poly(d, box, [(0.40, 0.53), (0.24, 0.50 + side * 0.04), (0.26, 0.56 + side * 0.03)],
+                 fill=col, outline=INK, w=1, a=200)
+    else:
+        poly(d, box, [(0.40, 0.53), (0.22, 0.47), (0.22, 0.60)], fill=col, outline=INK, w=1, a=200)
+
+
+def eyes_brows(d, box, kind="green"):
+    if kind == "green":
+        poly(d, box, [(0.24, 0.46), (0.50, 0.36), (0.76, 0.46), (0.50, 0.60)],
+             fill=(246, 244, 234), outline=INK, w=2, a=220)
+        ellipse(d, box, 0.50, 0.46, 0.10, 0.065, fill=(150, 170, 140), outline=INK, w=2, a=220)
+        ellipse(d, box, 0.50, 0.46, 0.035, 0.035, fill=INK, outline=INK, w=1, a=230)
+        line(d, box, [(0.26, 0.34), (0.50, 0.26), (0.74, 0.34)], col=INK, w=3)
+    else:
+        # 白眉：一段面部，眉上一撮白毛，眼下一条闭着的线
+        poly(d, box, [(0.26, 0.42), (0.74, 0.42), (0.70, 0.80), (0.30, 0.80)],
+             fill=(232, 216, 196), outline=(196, 178, 156), w=1, a=190)
+        line(d, box, [(0.30, 0.56), (0.44, 0.52), (0.58, 0.56)], col=INK, w=2)
+        line(d, box, [(0.30, 0.66), (0.44, 0.63), (0.58, 0.66)], col=INK, w=2)
+        for k in range(9):
+            x = 0.36 + k * 0.04
+            line(d, box, [(x, 0.47), (x - 0.02, 0.40)], col=(250, 248, 238), w=3, a=230)
+        line(d, box, [(0.36, 0.45), (0.62, 0.45)], col=INK2, w=1, a=150)
+
+
 # ---------------- 图版 ----------------
 
 BANDS = {
@@ -854,6 +1010,24 @@ def lessons():
             (lambda d, b: coins(d, b, True), "铢", lambda d, b: coins(d, b, False), "两"),
             (sheng, "笙箫鸣细细", drum, "钟鼓响摐摐"),
             (sheep, "苏武牧羊", fish, "庄周活鲋"),
+        ]),
+        10: ("四支 · 上", "上平四支", "上", [
+            (lambda d, b: tea_wine(d, b, False), "茶", lambda d, b: tea_wine(d, b, True), "酒"),
+            (lambda d, b: bird(d, b, (120, 116, 118)), "燕子",
+             lambda d, b: bird(d, b, (214, 190, 132), "fan"), "莺儿"),
+            (lotus, "半池红菡萏", trellis, "一架白荼蘼"),
+        ]),
+        11: ("四支 · 中", "上平四支", "中", [
+            (sword_play, "舞剑", go_board, "围棋"),
+            (ding, "汾水鼎", stele, "岘山碑"),
+            (flowers, "花开红锦绣", stream, "水漾碧琉璃"),
+        ]),
+        12: ("四支 · 下", "上平四支", "下", [
+            (ge, "戈", armor, "甲"),
+            (lambda d, b: bird(d, b, (150, 130, 170)), "紫燕",
+             lambda d, b: bird(d, b, (218, 196, 128), "fan"), "黄鹂"),
+            (lambda d, b: eyes_brows(d, b, "green"), "青眼",
+             lambda d, b: eyes_brows(d, b, "white"), "白眉"),
         ]),
     }
 

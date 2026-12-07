@@ -275,5 +275,72 @@
     "why": "待验：先单句探针，回读不对才换"
    }
   }
+ },
+ "010": {
+  "title": "四支 · 上",
+  "read": [
+   "茶对酒，赋对诗，燕子对莺儿。",
+   "栽花对种竹，落絮对游丝。",
+   "四目颉，一足夔，鸲鹆对鹭鸶。",
+   "半池红菡萏，一架白荼蘼。",
+   "几阵秋风能应候，一犁春雨甚知时。",
+   "智伯恩深，国士吞变形之炭；羊公德大，邑人竖堕泪之碑。"
+  ],
+  "note": [
+   "茶cha2 对dui4 酒jiu3 赋fu4 对dui4 诗shi1 燕yan4 子zi0 对dui4 莺ying1 儿er2",
+   "栽zai1 花hua1 对dui4 种zhong3 竹zhu2 落luo4 絮xu4 对dui4 游you2 丝si1",
+   "四si4 目mu4 颉jie2 一yi4 足zu2 夔kui2 鸲qu2 鹆yu4 对dui4 鹭lu4 鸶si1",
+   "半ban4 池chi2 红hong2 菡han4 萏dan4 一yi2 架jia4 白bai2 荼tu2 蘼mi2",
+   "几ji3 阵zhen4 秋qiu1 风feng1 能neng2 应ying1 候hou4 一yi4 犁li2 春chun1 雨yu3 甚shen4 知zhi1 时shi2",
+   "智zhi4 伯bo2 恩en1 深shen1 国guo2 士shi4 吞tun1 变bian4 形xing2 之zhi1 炭tan4 羊yang2 公gong1 德de2 大da4 邑yi4 人ren2 竖shu4 堕duo4 泪lei4 之zhi1 碑bei1"
+  ],
+  "table": {}
+ },
+ "011": {
+  "title": "四支 · 中",
+  "read": [
+   "行对止，速对迟，舞剑对围棋。",
+   "花笺对草字，竹简对毛锥。",
+   "汾水鼎，岘山碑，虎豹对熊罴。",
+   "花开红锦绣，水漾碧琉璃。",
+   "去妇因探邻舍枣，出妻为种后园葵。",
+   "笛韵和谐，仙管恰从云里降；橹声咿轧，渔舟正向雪中移。"
+  ],
+  "note": [
+   "行xing2 对dui4 止zhi3 速su4 对dui4 迟chi2 舞wu3 剑jian4 对dui4 围wei2 棋qi2",
+   "花hua1 笺jian1 对dui4 草cao3 字zi4 竹zhu2 简jian3 对dui4 毛mao2 锥zhui1",
+   "汾fen2 水shui3 鼎ding3 岘xian4 山shan1 碑bei1 虎hu3 豹bao4 对dui4 熊xiong2 罴pi2",
+   "花hua1 开kai1 红hong2 锦jin3 绣xiu4 水shui3 漾yang4 碧bi4 琉liu2 璃li2",
+   "去qu4 妇fu4 因yin1 探tan4 邻lin2 舍she4 枣zao3 出chu1 妻qi1 为wei4 种zhong3 后hou4 园yuan2 葵kui2",
+   "笛di2 韵yun4 和he2 谐xie2 仙xian1 管guan3 恰qia4 从cong2 云yun2 里li3 降jiang4 橹lu3 声sheng1 咿yi1 轧ya4 渔yu2 舟zhou1 正zheng4 向xiang4 雪xue3 中zhong1 移yi2"
+  ],
+  "table": {
+   "舍": {
+    "线谱": "she4",
+    "默认": "she3",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
+ },
+ "012": {
+  "title": "四支 · 下",
+  "read": [
+   "戈对甲，鼓对旗，紫燕对黄鹂。",
+   "梅酸对李苦，青眼对白眉。",
+   "三弄笛，一围棋，雨打对风吹。",
+   "海棠春睡早，杨柳昼眠迟。",
+   "张骏曾为槐树赋，杜陵不作海棠诗。",
+   "晋士特奇，可比一斑之豹；唐儒博识，堪为五总之龟。"
+  ],
+  "note": [
+   "戈ge1 对dui4 甲jia3 鼓gu3 对dui4 旗qi2 紫zi3 燕yan4 对dui4 黄huang2 鹂li2",
+   "梅mei2 酸suan1 对dui4 李li3 苦ku3 青qing1 眼yan3 对dui4 白bai2 眉mei2",
+   "三san1 弄nong4 笛di2 一yi4 围wei2 棋qi2 雨yu3 打da3 对dui4 风feng1 吹chui1",
+   "海hai3 棠tang2 春chun1 睡shui4 早zao3 杨yang2 柳liu3 昼zhou4 眠mian2 迟chi2",
+   "张zhang1 骏jun4 曾ceng2 为wei4 槐huai2 树shu4 赋fu4 杜du4 陵ling2 不bu2 作zuo4 海hai3 棠tang2 诗shi1",
+   "晋jin4 士shi4 特te4 奇qi2 可ke3 比bi3 一yi4 斑ban1 之zhi1 豹bao4 唐tang2 儒ru2 博bo2 识shi2 堪kan1 为wei4 五wu3 总zong3 之zhi1 龟gui1"
+  ],
+  "table": {}
  }
 }
