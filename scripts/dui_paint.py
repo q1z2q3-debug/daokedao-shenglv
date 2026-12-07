@@ -955,6 +955,115 @@ def build(no, title, yun, seg, bands, out):
     img.save(out)
 
 
+def pair_walk(d, box, coming=True):
+    """来对往：一道门。左图一人进门（来），右图一人出门（往）。"""
+    line(d, box, [(0.12, 0.84), (0.88, 0.84)], col=INK2, w=1, a=140)
+    poly(d, box, [(0.44, 0.80), (0.44, 0.30), (0.56, 0.30), (0.56, 0.80)], fill=None, outline=INK, w=3, a=200)
+    line(d, box, [(0.44, 0.30), (0.56, 0.30)], col=INK, w=2)
+    if coming:
+        figure(d, box, 0.34, 0.58, 1.0, robe=WASH["blue"])
+        line(d, box, [(0.20, 0.42), (0.30, 0.42)], col=(150, 52, 42), w=2, a=180)
+        poly(d, box, [(0.32, 0.42), (0.27, 0.385), (0.27, 0.455)], fill=(150, 52, 42), outline=None, w=0, a=180)
+    else:
+        figure(d, box, 0.66, 0.58, 1.0, robe=WASH["grey"])
+        line(d, box, [(0.70, 0.42), (0.82, 0.42)], col=(150, 52, 42), w=2, a=180)
+        poly(d, box, [(0.84, 0.42), (0.79, 0.385), (0.79, 0.455)], fill=(150, 52, 42), outline=None, w=0, a=180)
+
+
+def dense_sparse(d, box, dense=True):
+    """密对稀：左图一丛挤着的竹（密），右图三株疏疏的草（稀）。"""
+    line(d, box, [(0.12, 0.84), (0.88, 0.84)], col=INK2, w=1, a=140)
+    if dense:
+        for k in range(15):
+            x = 0.22 + k * 0.034
+            line(d, box, [(x, 0.82), (x + 0.02, 0.30 + 0.05 * (k % 3))], col=(96, 116, 96), w=3)
+            line(d, box, [(x, 0.54), (x + 0.07, 0.48)], col=(96, 116, 96), w=2)
+    else:
+        for k, x in enumerate([0.30, 0.50, 0.70]):
+            for j in range(3):
+                ang = -1.2 + 0.4 * j
+                line(d, box, [(x, 0.82), (x + 0.14 * math.cos(ang), 0.82 + 0.14 * math.sin(ang))],
+                     col=(96, 116, 96), w=2, a=190)
+
+
+def coral(d, box):
+    """珊瑚：海里分叉的红枝。"""
+    line(d, box, [(0.14, 0.82), (0.86, 0.82)], col=INK2, w=1, a=120)
+    base = (0.50, 0.80)
+    for dx, dy, lvl in [(0, 0.0, 0), (-0.10, -0.16, 1), (0.10, -0.16, 1), (-0.20, -0.30, 2),
+                        (0.02, -0.34, 2), (0.22, -0.30, 2), (-0.14, -0.44, 3), (0.14, -0.46, 3)]:
+        line(d, box, [(base[0] + dx * 0.6, base[1] + dy * 0.6), (base[0] + dx, base[1] + dy)],
+             col=(178, 108, 98), w=4 - min(lvl, 2), a=205)
+    for dx, dy in [(-0.14, -0.52), (0.14, -0.54), (0.02, -0.42), (-0.22, -0.38), (0.24, -0.38)]:
+        ellipse(d, box, base[0] + dx, base[1] + dy, 0.018, 0.026, fill=(190, 120, 110), outline=None, w=0, a=200)
+
+
+def tortoise_shell(d, box):
+    """玳瑁：一片带斑的龟甲。"""
+    ellipse(d, box, 0.50, 0.56, 0.22, 0.15, fill=(176, 138, 92), outline=INK, w=2, a=215)
+    ellipse(d, box, 0.50, 0.56, 0.17, 0.11, fill=(206, 172, 124), outline=INK2, w=1, a=200)
+    random.seed(11)
+    for k in range(14):
+        u = 0.50 + random.uniform(-0.15, 0.15)
+        v = 0.56 + random.uniform(-0.09, 0.09)
+        ellipse(d, box, u, v, random.uniform(0.010, 0.022), random.uniform(0.008, 0.016),
+                 fill=(126, 88, 60), outline=None, w=0, a=int(random.uniform(150, 210)))
+    for side in (-1, 1):
+        ellipse(d, box, 0.50 + side * 0.24, 0.76, 0.035, 0.022, fill=(186, 150, 104), outline=INK, w=2, a=205)
+
+
+def willow(d, box):
+    """柳依依：垂下来的柳条。"""
+    line(d, box, [(0.50, 0.86), (0.50, 0.26)], col=(126, 104, 78), w=4)
+    for k in range(7):
+        ang = (k - 3) * 0.34
+        pts = []
+        for i in range(12):
+            t = i / 11
+            pts.append((0.50 + math.sin(ang) * t * 0.30 + 0.03 * math.sin(t * 5 + k),
+                        0.26 + t * 0.56))
+        line(d, box, pts, col=(112, 132, 100), w=2, a=180)
+    for k in range(16):
+        u = 0.26 + random.uniform(0, 0.48)
+        v = 0.44 + random.uniform(0, 0.40)
+        ellipse(d, box, u, v, 0.008, 0.014, fill=(136, 152, 114), outline=None, w=0, a=190)
+
+
+def tiger_tally(d, box):
+    """虎节：一枚虎形的符节。"""
+    poly(d, box, [(0.34, 0.42), (0.62, 0.38), (0.66, 0.52), (0.60, 0.62), (0.38, 0.62), (0.32, 0.52)],
+         fill=(196, 178, 140), outline=INK, w=2, a=215)
+    ellipse(d, box, 0.62, 0.44, 0.026, 0.020, fill=INK2, outline=INK, w=1, a=210)
+    poly(d, box, [(0.32, 0.44), (0.24, 0.40), (0.26, 0.50)], fill=(196, 178, 140), outline=INK, w=2, a=200)
+    for k in range(3):
+        line(d, box, [(0.36, 0.58 + k * 0.01), (0.30, 0.70 + k * 0.03)], col=INK2, w=2, a=150)
+    line(d, box, [(0.50, 0.40), (0.50, 0.30)], col=(150, 52, 42), w=3)
+    ellipse(d, box, 0.50, 0.28, 0.025, 0.016, fill=(150, 52, 42), outline=None, w=0, a=200)
+
+
+def catkin(d, box):
+    """杨花：一树飞絮。"""
+    line(d, box, [(0.46, 0.86), (0.52, 0.36)], col=(126, 104, 78), w=3)
+    for k in range(4):
+        line(d, box, [(0.52, 0.44), (0.52 - 0.14 + k * 0.09, 0.34)], col=(126, 104, 78), w=2, a=180)
+    random.seed(5)
+    for k in range(34):
+        u, v = random.uniform(0.16, 0.88), random.uniform(0.20, 0.62)
+        r = random.uniform(0.010, 0.018)
+        ellipse(d, box, u, v, r, r * 0.8, fill=(250, 248, 240), outline=(206, 202, 190), w=1, a=225)
+
+
+def laurel(d, box):
+    """桂叶：厚而硬的椭圆叶。"""
+    line(d, box, [(0.50, 0.86), (0.52, 0.28)], col=(120, 104, 80), w=3)
+    for k in range(8):
+        side = -1 if k % 2 else 1
+        y = 0.34 + k * 0.06
+        ellipse(d, box, 0.52 + side * 0.14, y + 0.02, 0.085, 0.030, fill=(146, 152, 116),
+                 outline=INK, w=1, a=210)
+        line(d, box, [(0.52 + side * 0.06, y), (0.52 + side * 0.22, y + 0.03)], col=INK2, w=1, a=130)
+
+
 def lessons():
     return {
         1: ("一东 · 上", "上平一东", "上", [
@@ -1021,6 +1130,25 @@ def lessons():
             (sword_play, "舞剑", go_board, "围棋"),
             (ding, "汾水鼎", stele, "岘山碑"),
             (flowers, "花开红锦绣", stream, "水漾碧琉璃"),
+        ]),
+        13: ("五微 · 上", "上平五微", "上", [
+            (lambda d, b: pair_walk(d, b, True), "来",
+             lambda d, b: pair_walk(d, b, False), "往"),
+            (lambda d, b: dense_sparse(d, b, True), "密",
+             lambda d, b: dense_sparse(d, b, False), "稀"),
+            (lambda d, b: (bird(d, b, (120, 116, 118), "fork"),
+                           line(d, b, [(0.86, 0.36), (0.70, 0.24)], col=INK2, w=1, a=120)), "燕舞",
+             lambda d, b: bird(d, b, (214, 190, 132), "fan"), "莺飞"),
+        ]),
+        14: ("五微 · 中", "上平五微", "中", [
+            (coral, "珊瑚", tortoise_shell, "玳瑁"),
+            (lambda d, b: blossom(d, b, 5, (198, 150, 148)), "桃灼灼", willow, "柳依依"),
+            (lambda d, b: sword(d, b), "三尺剑", armor, "一戎衣"),
+        ]),
+        15: ("五微 · 下", "上平五微", "下", [
+            (tiger_tally, "虎节", lambda d, b: flag(d, b, "ling"), "龙旗"),
+            (catkin, "杨花", laurel, "桂叶"),
+            (waves, "荡荡", mountain_steep, "巍巍"),
         ]),
         12: ("四支 · 下", "上平四支", "下", [
             (ge, "戈", armor, "甲"),
