@@ -9,6 +9,14 @@
    "两岸晓烟杨柳绿，一园春雨杏花红。",
    "两鬓风霜，途次早行之客；一蓑烟雨，溪边晚钓之翁。"
   ],
+  "note": [
+   "云yun2 对dui4 雨yu3 雪xue3 对dui4 风feng1 晚wan3 照zhao4 对dui4 晴qing2 空kong1",
+   "来lai2 鸿hong2 对dui4 去qu4 燕yan4 宿su4 鸟niao3 对dui4 鸣ming2 虫chong2",
+   "三san1 尺chi3 剑jian4 六liu4 钧jun1 弓gong1 岭ling3 北bei3 对dui4 江jiang1 东dong1",
+   "人ren2 间jian1 清qing1 暑shu3 殿dian4 天tian1 上shang4 广guang3 寒han2 宫gong1",
+   "两liang3 岸an4 晓xiao3 烟yan1 杨yang2 柳liu3 绿lv4 一yi4 园yuan2 春chun1 雨yu3 杏xing4 花hua1 红hong2",
+   "两liang3 鬓bin4 风feng1 霜shuang1 途tu2 次ci4 早zao3 行xing2 之zhi1 客ke4 一yi4 蓑suo1 烟yan1 雨yu3 溪xi1 边bian1 晚wan3 钓diao4 之zhi1 翁weng1"
+  ],
   "table": {}
  },
  "002": {
@@ -21,33 +29,52 @@
    "梁帝讲经同泰寺，汉皇置酒未央宫。",
    "尘虑萦心，懒抚七弦绿绮；霜华满鬓，羞看百炼青铜。"
   ],
+  "note": [
+   "沿yan2 对dui4 革ge2 异yi4 对dui4 同tong2 白bai2 叟sou3 对dui4 黄huang2 童tong2",
+   "江jiang1 风feng1 对dui4 海hai3 雾wu4 牧mu4 子zi0 对dui4 渔yu2 翁weng1",
+   "颜yan2 巷xiang4 陋lou4 阮ruan3 途tu2 穷qiong2 冀ji4 北bei3 对dui4 辽liao2 东dong1",
+   "池chi2 中zhong1 濯zhuo2 足zu2 水shui3 门men2 外wai4 打da3 头tou2 风feng1",
+   "梁liang2 帝di4 讲jiang3 经jing1 同tong2 泰tai4 寺si4 汉han4 皇huang2 置zhi4 酒jiu3 未wei4 央yang1 宫gong1",
+   "尘chen2 虑lv4 萦ying2 心xin1 懒lan3 抚fu3 七qi1 弦xian2 绿lv4 绮qi3 霜shuang1 华hua2 满man3 鬓bin4 羞xiu1 看kan4 百bai3 炼lian4 青qing1 铜tong2"
+  ],
   "table": {}
  },
  "003": {
   "title": "一东 · 下",
   "read": [
-   "贫对富，色对通，野叟对溪童。",
+   "贫对富，塞对通，野叟对溪童。",
    "鬓皤对眉绿，齿皓对唇红。",
    "天浩浩，日融融，佩剑对弯弓。",
    "半溪流水绿，千树落花红。",
    "野渡燕穿杨柳雨，芳池鱼戏芰荷风。",
-   "女紫眉纤，额下现一弯新月；男儿气壮，胸中吐万丈常虹。"
+   "女子眉纤，额下现一弯新月；男儿气壮，胸中吐万丈长虹。"
+  ],
+  "note": [
+   "贫pin2 对dui4 富fu4 塞se4 对dui4 通tong1 野ye3 叟sou3 对dui4 溪xi1 童tong2",
+   "鬓bin4 皤po2 对dui4 眉mei2 绿lv4 齿chi3 皓hao4 对dui4 唇chun2 红hong2",
+   "天tian1 浩hao4 浩hao4 日ri4 融rong2 融rong2 佩pei4 剑jian4 对dui4 弯wan1 弓gong1",
+   "半ban4 溪xi1 流liu2 水shui3 绿lv4 千qian1 树shu4 落luo4 花hua1 红hong2",
+   "野ye3 渡du4 燕yan4 穿chuan1 杨yang2 柳liu3 雨yu3 芳fang1 池chi2 鱼yu2 戏xi4 芰ji4 荷he2 风feng1",
+   "女nv3 子zi3 眉mei2 纤xian1 额e2 下xia4 现xian4 一yi4 弯wan1 新xin1 月yue4 男nan2 儿er2 气qi4 壮zhuang4 胸xiong1 中zhong1 吐tu3 万wan4 丈zhang4 长chang2 虹hong2"
   ],
   "table": {
    "塞": {
     "线谱": "se4",
     "默认": "sai1",
-    "换": "色"
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
    },
    "子": {
     "线谱": "zi3",
     "默认": "zi",
-    "换": "紫"
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
    },
    "长": {
     "线谱": "chang2",
     "默认": "zhang3",
-    "换": "常"
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
    }
   }
  }
