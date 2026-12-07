@@ -19,12 +19,13 @@ HAN = re.compile(r"[\u4e00-\u9fff]")
 
 
 def py_seq(text):
-    """返回 [(字, 无声调音节)]。"""
+    """返回 [(字, 无声调音节)]。ASR 只给字，多音字取第一个读音，另存全部读音供宽松比对。"""
     out = []
-    for ch, p in zip(text, pinyin(text, style=Style.TONE3, neutral_tone_with_five=False)):
-        if not p:
+    for ch, o in zip(text, pinyin(text, style=Style.TONE3, neutral_tone_with_five=False, heteronym=True)):
+        if not o:
             continue
-        out.append((ch, p[0].rstrip("012345").replace("ü", "v")))
+        alts = [x.rstrip("012345").replace("ü", "v") for x in o]
+        out.append((ch, alts[0], alts))
     return out
 
 
@@ -34,8 +35,13 @@ def load(no):
 
 
 def lesson(no):
-    mod = importlib.import_module("data_001_003")
-    return next(x for x in mod.LESSONS if x["no"] == int(no))
+    import glob, os.path as osp
+    for f in sorted(glob.glob(osp.join(ROOT, "scripts", "data_*.py"))):
+        mod = importlib.import_module(osp.basename(f)[:-3])
+        for x in mod.LESSONS:
+            if x["no"] == int(no):
+                return x
+    raise KeyError(no)
 
 
 def truth(no):
@@ -65,8 +71,13 @@ def main(no):
             continue
         w = "".join(f"{want[k][0]}({want[k][1]})" for k in range(i1, i2))
         g = "".join(f"{got[k][0]}({got[k][1]})" for k in range(j1, j2))
-        diff = [k for k in range(min(i2 - i1, j2 - j1))
-                if wa_s[i1 + k] != ga_s[j1 + k]]
+        def same(k):
+            want_k = wa_s[i1 + k]
+            got_k = got[j1 + k]
+            # ASR 给的是字，多音字只要任一读音对得上就算过（声调另有探针把关）
+            return want_k == got_k[1] or want_k in got_k[2]
+
+        diff = [k for k in range(min(i2 - i1, j2 - j1)) if not same(k)]
         if diff:
             bad += len(diff)
             print(f"  异音 线谱[{w}] ← 回读[{g}]")

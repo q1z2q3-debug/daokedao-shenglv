@@ -77,5 +77,104 @@
     "why": "待验：先单句探针，回读不对才换"
    }
   }
+ },
+ "004": {
+  "title": "二冬 · 上",
+  "read": [
+   "晨对午，夏对冬。下饷对高舂。",
+   "青春对白昼，古柏对苍松。",
+   "垂钓客，荷锄翁。仙鹤对神龙。",
+   "凤冠珠闪烁，螭带玉玲珑。",
+   "三元及第才千顷，一品当朝禄万钟。",
+   "花萼楼前，仙李盘根调国脉；沉香亭畔，娇杨擅宠起边风。"
+  ],
+  "note": [
+   "晨chen2 对dui4 午wu3 夏xia4 对dui4 冬dong1 下xia4 饷xiang3 对dui4 高gao1 舂chong1",
+   "青qing1 春chun1 对dui4 白bai2 昼zhou4 古gu3 柏bai3 对dui4 苍cang1 松song1",
+   "垂chui2 钓diao4 客ke4 荷he4 锄chu2 翁weng1 仙xian1 鹤he4 对dui4 神shen2 龙long2",
+   "凤feng4 冠guan1 珠zhu1 闪shan3 烁shuo4 螭chi1 带dai4 玉yu4 玲ling2 珑long2",
+   "三san1 元yuan2 及ji2 第di4 才cai2 千qian1 顷qing3 一yi4 品pin3 当dang1 朝chao2 禄lu4 万wan4 钟zhong1",
+   "花hua1 萼e4 楼lou2 前qian2 仙xian1 李li3 盘pan2 根gen1 调tiao2 国guo2 脉mai4 沉chen2 香xiang1 亭ting2 畔pan4 娇jiao1 杨yang2 擅shan4 宠chong3 起qi3 边bian1 风feng1"
+  ],
+  "table": {
+   "荷": {
+    "线谱": "he4",
+    "默认": "he2",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   },
+   "调": {
+    "线谱": "tiao2",
+    "默认": "diao4",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
+ },
+ "005": {
+  "title": "二冬 · 中",
+  "read": [
+   "清对淡，薄对浓。暮鼓对晨钟。",
+   "山茶对石菊，烟锁对云封。",
+   "金菡萏，玉芙蓉。绿绮对青锋。",
+   "早汤先宿酒，晚食继朝饔。",
+   "唐库金钱能化蝶，延津宝剑会成龙。",
+   "巫峡浪传，云雨荒唐神女庙；岱宗遥望，儿孙罗列丈人峰。"
+  ],
+  "note": [
+   "清qing1 对dui4 淡dan4 薄bo2 对dui4 浓nong2 暮mu4 鼓gu3 对dui4 晨chen2 钟zhong1",
+   "山shan1 茶cha2 对dui4 石shi2 菊ju2 烟yan1 锁suo3 对dui4 云yun2 封feng1",
+   "金jin1 菡han4 萏dan4 玉yu4 芙fu2 蓉rong2 绿lv4 绮qi3 对dui4 青qing1 锋feng1",
+   "早zao3 汤tang1 先xian1 宿su4 酒jiu3 晚wan3 食shi2 继ji4 朝chao2 饔yong1",
+   "唐tang2 库ku4 金jin1 钱qian2 能neng2 化hua4 蝶die2 延yan2 津jin1 宝bao3 剑jian4 会hui4 成cheng2 龙long2",
+   "巫wu1 峡xia2 浪lang4 传chuan2 云yun2 雨yu3 荒huang1 唐tang2 神shen2 女nv3 庙miao4 岱dai4 宗zong1 遥yao2 望wang4 儿er2 孙sun1 罗luo2 列lie4 丈zhang4 人ren2 峰feng1"
+  ],
+  "table": {
+   "薄": {
+    "线谱": "bo2",
+    "默认": "bao2",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
+ },
+ "006": {
+  "title": "二冬 · 下",
+  "read": [
+   "繁对简，叠对重。意懒对心慵。",
+   "仙翁对释伴，道范对儒宗。",
+   "花灼灼，草茸茸。浪蝶对狂蜂。",
+   "数竿君子竹，五树大夫松。",
+   "高皇灭项凭三杰，虞帝承尧殛四凶。",
+   "内苑佳人，满地风光愁不尽；边关过客，连天烟草憾无穷。"
+  ],
+  "note": [
+   "繁fan2 对dui4 简jian3 叠die2 对dui4 重chong2 意yi4 懒lan3 对dui4 心xin1 慵yong1",
+   "仙xian1 翁weng1 对dui4 释shi4 伴ban4 道dao4 范fan4 对dui4 儒ru2 宗zong1",
+   "花hua1 灼zhuo2 灼zhuo2 草cao3 茸rong1 茸rong1 浪lang4 蝶die2 对dui4 狂kuang2 蜂feng1",
+   "数shu4 竿gan1 君jun1 子zi3 竹zhu2 五wu3 树shu4 大da4 夫fu1 松song1",
+   "高gao1 皇huang2 灭mie4 项xiang4 凭ping2 三san1 杰jie2 虞yu2 帝di4 承cheng2 尧yao2 殛ji2 四si4 凶xiong1",
+   "内nei4 苑yuan4 佳jia1 人ren2 满man3 地di4 风feng1 光guang1 愁chou2 不bu2 尽jin4 边bian1 关guan1 过guo4 客ke4 连lian2 天tian1 烟yan1 草cao3 憾han4 无wu2 穷qiong2"
+  ],
+  "table": {
+   "重": {
+    "线谱": "chong2",
+    "默认": "zhong4",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   },
+   "子": {
+    "线谱": "zi3",
+    "默认": "zi",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   },
+   "尽": {
+    "线谱": "jin4",
+    "默认": "jin3",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
  }
 }
