@@ -508,6 +508,214 @@ def pine(d, box):
         poly(d, box, pts, fill=(146, 166, 130), outline=(108, 122, 94), w=2, a=200)
 
 
+# ---------------- 三江用的小景 ----------------
+
+def tower(d, box, kind="楼"):
+    line(d, box, [(0.10, 0.84), (0.90, 0.84)], col=INK2, w=1, a=140)
+    if kind == "楼":
+        w0 = 0.16
+        for k in range(3):
+            y = 0.64 - k * 0.15
+            w = w0 - k * 0.025
+            poly(d, box, [(0.50 - w, y), (0.50 + w, y), (0.50 + w * 0.86, y - 0.06), (0.50 - w * 0.86, y - 0.06)],
+                 fill=(214, 200, 172), outline=INK, w=2, a=200)
+            line(d, box, [(0.50 - w * 0.9, y - 0.06), (0.50 - w * 0.6, y - 0.12)], col=(126, 110, 88), w=2)
+            line(d, box, [(0.50 + w * 0.9, y - 0.06), (0.50 + w * 0.6, y - 0.12)], col=(126, 110, 88), w=2)
+        line(d, box, [(0.50, 0.24), (0.50, 0.18)], col=INK, w=2)
+    else:
+        poly(d, box, [(0.30, 0.72), (0.66, 0.72), (0.62, 0.40), (0.34, 0.40)],
+             fill=(206, 196, 168), outline=INK, w=2, a=200)
+        poly(d, box, [(0.28, 0.40), (0.68, 0.40), (0.52, 0.26)],
+             fill=(160, 148, 122), outline=INK, w=2, a=200)
+        line(d, box, [(0.34, 0.72), (0.34, 0.84)], col=(120, 104, 80), w=3)
+        line(d, box, [(0.62, 0.72), (0.62, 0.84)], col=(120, 104, 80), w=3)
+
+
+def jia(d, box):
+    """玉斝：三足两耳，口方腰束。"""
+    poly(d, box, [(0.40, 0.40), (0.60, 0.40), (0.56, 0.54), (0.58, 0.66), (0.42, 0.66), (0.44, 0.54)],
+         fill=(198, 208, 196), outline=INK, w=2, a=215)
+    poly(d, box, [(0.36, 0.36), (0.64, 0.36), (0.62, 0.41), (0.38, 0.41)],
+         fill=(188, 200, 190), outline=INK, w=2, a=215)
+    for side in (-1, 1):
+        line(d, box, [(0.50 + side * 0.15, 0.42), (0.50 + side * 0.20, 0.36),
+                      (0.50 + side * 0.14, 0.35), (0.50 + side * 0.12, 0.40)], col=INK, w=2)
+    for (dx, dy) in [(-0.07, 0.0), (0.0, 0.0), (0.07, 0.0)]:
+        line(d, box, [(0.50 + dx, 0.66), (0.50 + dx * 1.4, 0.78)], col=INK, w=3)
+        line(d, box, [(0.50 + dx * 1.4, 0.78), (0.50 + dx * 1.7, 0.80)], col=INK, w=2)
+
+
+def lamp(d, box, x=0.50, y=0.50, s=1.0, flame=True):
+    poly(d, box, [(x - 0.10 * s, y + 0.10 * s), (x + 0.10 * s, y + 0.10 * s),
+                  (x + 0.07 * s, y + 0.20 * s), (x - 0.07 * s, y + 0.20 * s)],
+         fill=(206, 200, 186), outline=INK, w=2, a=210)
+    line(d, box, [(x, y + 0.02 * s), (x, y + 0.10 * s)], col=INK, w=2)
+    if flame:
+        ellipse(d, box, x, y - 0.02 * s, 0.022 * s, 0.032 * s, fill=(226, 196, 138), outline=None, w=0, a=220)
+
+
+def gate(d, box):
+    poly(d, box, [(0.30, 0.80), (0.70, 0.80), (0.70, 0.42), (0.30, 0.42)],
+         fill=(200, 190, 168), outline=INK, w=2, a=200)
+    poly(d, box, [(0.42, 0.80), (0.58, 0.80), (0.58, 0.52), (0.50, 0.46), (0.42, 0.52)],
+         fill=(226, 218, 196), outline=INK, w=2, a=200)
+    for k in range(3):
+        line(d, box, [(0.30, 0.44 + k * 0.02), (0.70, 0.44 + k * 0.02)], col=(150, 52, 42), w=1, a=120)
+
+
+def bamboo_window(d, box):
+    x0, y0, x1, y1 = box
+    # 窗框
+    frame_x0, frame_y0 = 0.16, 0.22
+    frame_x1, frame_y1 = 0.86, 0.80
+    d.rectangle([x0 + (x1 - x0) * frame_x0, y0 + (y1 - y0) * frame_y0,
+                 x0 + (x1 - x0) * frame_x1, y0 + (y1 - y0) * frame_y1],
+                outline=(140, 130, 110, 190), width=3)
+    for k in range(1, 3):
+        yy = frame_y0 + (frame_y1 - frame_y0) * k / 3
+        d.line([(x0 + (x1 - x0) * frame_x0, y0 + (y1 - y0) * yy),
+                (x0 + (x1 - x0) * frame_x1, y0 + (y1 - y0) * yy)], fill=(140, 130, 110, 170), width=2)
+    for k in range(1, 4):
+        xx = frame_x0 + (frame_x1 - frame_x0) * k / 4
+        d.line([(x0 + (x1 - x0) * xx, y0 + (y1 - y0) * frame_y0),
+                (x0 + (x1 - x0) * xx, y0 + (y1 - y0) * frame_y1)], fill=(140, 130, 110, 170), width=2)
+    for k, x in enumerate([0.34, 0.50, 0.66]):
+        line(d, box, [(x, 0.86), (x, 0.18)], col=(126, 150, 116), w=4, a=180)
+        for side in (-1, 1):
+            for j in range(4):
+                yy = 0.26 + j * 0.14
+                poly(d, box, [(x, yy), (x + side * 0.10, yy - 0.05), (x + side * 0.10, yy - 0.02)],
+                     fill=(168, 190, 152), outline=(130, 152, 116), w=1, a=200)
+
+
+def path_flowers(d, box):
+    poly(d, box, [(0.06, 0.86), (0.94, 0.86), (0.82, 0.62), (0.18, 0.62)],
+         fill=(228, 218, 198), outline=(180, 168, 146), w=1, a=200)
+    random.seed(21)
+    for k in range(16):
+        x = 0.10 + 0.80 * random.random()
+        y = 0.62 + 0.22 * random.random()
+        for j in range(4):
+            ang = 2 * math.pi * j / 4 + k
+            ellipse(d, box, x + 0.022 * math.cos(ang), y + 0.018 * math.sin(ang), 0.016, 0.014,
+                     fill=(214, 186, 120), outline=None, w=0, a=190)
+
+
+def flag(d, box, kind="jing"):
+    line(d, box, [(0.50, 0.86), (0.50, 0.18)], col=(120, 100, 74), w=3)
+    if kind == "jing":
+        poly(d, box, [(0.50, 0.22), (0.86, 0.28), (0.50, 0.40)], fill=(196, 172, 140), outline=INK, w=2, a=210)
+        for k in range(3):
+            line(d, box, [(0.56, 0.26 + k * 0.04), (0.76, 0.27 + k * 0.04)], col=(150, 52, 42), w=1, a=150)
+    else:
+        poly(d, box, [(0.52, 0.22), (0.86, 0.36), (0.86, 0.50), (0.52, 0.42)],
+             fill=(176, 190, 186), outline=INK, w=2, a=210)
+        for k in range(3):
+            line(d, box, [(0.60, 0.26 + k * 0.05), (0.84, 0.34 + k * 0.05)], col=INK2, w=1, a=130)
+
+
+def mountain_steep(d, box):
+    poly(d, box, [(0.10, 0.86), (0.36, 0.30), (0.46, 0.44), (0.54, 0.18), (0.66, 0.46),
+                  (0.78, 0.34), (0.92, 0.86)], fill=(178, 186, 168), outline=INK, w=2, a=200)
+    line(d, box, [(0.54, 0.18), (0.54, 0.10)], col=INK2, w=1, a=140)
+    for k in range(3):
+        line(d, box, [(0.36 + k * 0.02, 0.62 + k * 0.06), (0.44 + k * 0.02, 0.58 + k * 0.06)],
+             col=INK2, w=1, a=110)
+
+
+def stream(d, box):
+    for k, (y, a, w) in enumerate([(0.52, 200, 4), (0.62, 180, 3), (0.72, 160, 3), (0.80, 140, 2)]):
+        pts = []
+        for i in range(21):
+            t = i / 20
+            pts.append((0.06 + 0.88 * t, y + 0.03 * math.sin(t * 6.0 + k)))
+        line(d, box, pts, col=(150, 174, 176), w=w, a=a)
+    ellipse(d, box, 0.30, 0.50, 0.03, 0.02, fill=None, outline=INK2, w=1, a=140)
+    ellipse(d, box, 0.62, 0.60, 0.02, 0.015, fill=None, outline=INK2, w=1, a=120)
+
+
+def wine_house(d, box):
+    poly(d, box, [(0.20, 0.80), (0.72, 0.80), (0.66, 0.46), (0.26, 0.46)],
+         fill=(206, 196, 170), outline=INK, w=2, a=200)
+    poly(d, box, [(0.16, 0.46), (0.76, 0.46), (0.50, 0.32)], fill=(150, 138, 114), outline=INK, w=2, a=200)
+    line(d, box, [(0.30, 0.74), (0.30, 0.60)], col=INK, w=2)
+    line(d, box, [(0.78, 0.42), (0.78, 0.28)], col=(120, 100, 74), w=2)
+    poly(d, box, [(0.78, 0.28), (0.90, 0.30), (0.90, 0.42)], fill=(196, 172, 140), outline=INK, w=1, a=200)
+    d.text((box[0] + (box[2] - box[0]) * 0.80, box[1] + (box[3] - box[1]) * 0.33), "酒", font=font(22), fill=INK2 + (200,))
+
+
+def book_window(d, box):
+    x0, y0, x1, y1 = box
+    d.rectangle([x0 + (x1 - x0) * 0.24, y0 + (y1 - y0) * 0.24,
+                 x0 + (x1 - x0) * 0.76, y0 + (y1 - y0) * 0.70], outline=(140, 130, 110, 190), width=3)
+    for k in range(1, 2):
+        d.line([(x0 + (x1 - x0) * 0.50, y0 + (y1 - y0) * 0.24),
+                (x0 + (x1 - x0) * 0.50, y0 + (y1 - y0) * 0.70)], fill=(140, 130, 110, 170), width=2)
+    d.line([(x0 + (x1 - x0) * 0.24, y0 + (y1 - y0) * 0.47),
+            (x0 + (x1 - x0) * 0.76, y0 + (y1 - y0) * 0.47)], fill=(140, 130, 110, 170), width=2)
+    poly(d, box, [(0.40, 0.78), (0.62, 0.78), (0.58, 0.84), (0.44, 0.84)],
+         fill=(222, 212, 188), outline=INK, w=2, a=200)
+    line(d, box, [(0.50, 0.78), (0.50, 0.70)], col=INK, w=1)
+    ellipse(d, box, 0.50, 0.68, 0.03, 0.02, fill=(226, 196, 138), outline=None, w=0, a=220)
+
+
+def coins(d, box, small=True):
+    n, r = (6, 0.055) if small else (3, 0.10)
+    random.seed(3)
+    for k in range(n):
+        x = 0.28 + (k % 3) * (0.22 if small else 0.26)
+        y = 0.44 + (k // 3) * (0.22 if small else 0.24)
+        ellipse(d, box, x, y, r, r * 0.62, fill=(206, 186, 140), outline=INK, w=2, a=210)
+        d.rectangle([box[0] + (box[2] - box[0]) * (x - 0.012), box[1] + (box[3] - box[1]) * (y - 0.012),
+                     box[0] + (box[2] - box[0]) * (x + 0.012), box[1] + (box[3] - box[1]) * (y + 0.012)],
+                    fill=(247, 243, 232, 220), outline=INK)
+
+
+def sheng(d, box):
+    """笙：一排竹管，长短不一，下接笙斗。"""
+    for k in range(6):
+        x = 0.36 + k * 0.05
+        h = 0.20 + (k % 3) * 0.06
+        line(d, box, [(x, 0.68), (x, 0.68 - h)], col=(186, 168, 130), w=3, a=210)
+        line(d, box, [(x - 0.014, 0.68 - h), (x + 0.014, 0.68 - h)], col=INK2, w=1, a=160)
+    poly(d, box, [(0.34, 0.68), (0.64, 0.68), (0.60, 0.80), (0.38, 0.80)],
+         fill=(206, 178, 136), outline=INK, w=2, a=210)
+    line(d, box, [(0.40, 0.80), (0.38, 0.86)], col=INK2, w=2)
+
+
+def sheep(d, box):
+    line(d, box, [(0.10, 0.84), (0.90, 0.84)], col=INK2, w=1, a=140)
+    for k, x in enumerate([0.32, 0.55]):
+        body_y = 0.58 + 0.02 * k
+        # 羊身：一圈羊毛鼓包
+        for j in range(11):
+            ang = 2 * math.pi * j / 11
+            ellipse(d, box, x + 0.085 * math.cos(ang), body_y + 0.055 * math.sin(ang),
+                    0.042, 0.040, fill=(242, 238, 228), outline=(196, 190, 176), w=1, a=230)
+        ellipse(d, box, x, body_y, 0.075, 0.05, fill=(244, 240, 230), outline=INK, w=2, a=230)
+        # 四腿
+        for j in range(2):
+            line(d, box, [(x - 0.05 + j * 0.10, body_y + 0.05), (x - 0.05 + j * 0.10, 0.82)], col=INK, w=2)
+        # 头
+        ellipse(d, box, x - 0.12, body_y - 0.03, 0.032, 0.026, fill=(214, 206, 188), outline=INK, w=2, a=230)
+        line(d, box, [(x - 0.145, body_y - 0.05), (x - 0.16, body_y - 0.08)], col=INK, w=1)
+    for k in range(10):
+        line(d, box, [(0.14 + k * 0.08, 0.82), (0.12 + k * 0.08, 0.70)], col=(150, 168, 132), w=1, a=150)
+
+
+def fish(d, box):
+    for k, (y, a) in enumerate([(0.52, 200), (0.66, 170), (0.78, 150)]):
+        pts = []
+        for i in range(21):
+            t = i / 20
+            pts.append((0.06 + 0.88 * t, y + 0.02 * math.sin(t * 5.0 + k * 1.4)))
+        line(d, box, pts, col=(150, 174, 176), w=2, a=a)
+    ellipse(d, box, 0.46, 0.60, 0.11, 0.055, fill=(206, 196, 168), outline=INK, w=2, a=210)
+    poly(d, box, [(0.57, 0.60), (0.70, 0.53), (0.70, 0.67)], fill=(206, 196, 168), outline=INK, w=2, a=200)
+    d.ellipse([box[0] + (box[2] - box[0]) * 0.395, box[1] + (box[3] - box[1]) * 0.588,
+               box[0] + (box[2] - box[0]) * 0.405, box[1] + (box[3] - box[1]) * 0.598], fill=INK + (220,))
+
+
 # ---------------- 图版 ----------------
 
 BANDS = {
@@ -631,6 +839,21 @@ def lessons():
             (flowers, "花灼灼", grass, "草茸茸"),
             (lambda d, b: butterfly(d, b, (206, 172, 156)), "浪蝶", bee, "狂蜂"),
             (bamboo, "数竿君子竹", pine, "五树大夫松"),
+        ]),
+        7: ("三江 · 上", "上平三江", "上", [
+            (lambda d, b: tower(d, b, "楼"), "楼", lambda d, b: tower(d, b, "阁"), "阁"),
+            (jia, "玉斝", lambda d, b: (lamp(d, b, 0.50, 0.52, 1.6), ellipse(d, b, 0.50, 0.50, 0.05, 0.03, fill=(226, 196, 138), outline=None, w=0, a=120)), "银釭"),
+            (path_flowers, "漫烂黄花都满径", bamboo_window, "扶疏绿竹正盈窗"),
+        ]),
+        8: ("三江 · 中", "上平三江", "中", [
+            (lambda d, b: flag(d, b, "jing"), "旌", lambda d, b: flag(d, b, "pei"), "旆"),
+            (mountain_steep, "山岌岌", stream, "水淙淙"),
+            (wine_house, "清风生酒舍", book_window, "皓月照书窗"),
+        ]),
+        9: ("三江 · 下", "上平三江", "下", [
+            (lambda d, b: coins(d, b, True), "铢", lambda d, b: coins(d, b, False), "两"),
+            (sheng, "笙箫鸣细细", drum, "钟鼓响摐摐"),
+            (sheep, "苏武牧羊", fish, "庄周活鲋"),
         ]),
     }
 

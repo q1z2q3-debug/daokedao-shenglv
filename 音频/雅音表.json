@@ -176,5 +176,104 @@
     "why": "待验：先单句探针，回读不对才换"
    }
   }
+ },
+ "007": {
+  "title": "三江 · 上",
+  "read": [
+   "楼对阁，户对窗。巨海对长江。",
+   "蓉裳对蕙帐，玉斝对银釭。",
+   "青布幔，碧油幢。宝剑对金缸。",
+   "忠心安社稷，利口覆家邦。",
+   "世祖中兴延马武，桀王失道杀龙逄。",
+   "秋雨潇潇，漫烂黄花都满径；春风袅袅，扶疏绿竹正盈窗。"
+  ],
+  "note": [
+   "楼lou2 对dui4 阁ge2 户hu4 对dui4 窗chuang1 巨ju4 海hai3 对dui4 长chang2 江jiang1",
+   "蓉rong2 裳chang2 对dui4 蕙hui4 帐zhang4 玉yu4 斝jia3 对dui4 银yin2 釭gang1",
+   "青qing1 布bu4 幔man4 碧bi4 油you2 幢chuang2 宝bao3 剑jian4 对dui4 金jin1 缸gang1",
+   "忠zhong1 心xin1 安an1 社she4 稷ji4 利li4 口kou3 覆fu4 家jia1 邦bang1",
+   "世shi4 祖zu3 中zhong1 兴xing1 延yan2 马ma3 武wu3 桀jie2 王wang2 失shi1 道dao4 杀sha1 龙long2 逄pang2",
+   "秋qiu1 雨yu3 潇xiao1 潇xiao1 漫man4 烂lan4 黄huang2 花hua1 都dou1 满man3 径jing4 春chun1 风feng1 袅niao3 袅niao3 扶fu2 疏shu1 绿lv4 竹zhu2 正zheng4 盈ying2 窗chuang1"
+  ],
+  "table": {
+   "长": {
+    "线谱": "chang2",
+    "默认": "zhang3",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   },
+   "裳": {
+    "线谱": "chang2",
+    "默认": "shang",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
+ },
+ "008": {
+  "title": "三江 · 中",
+  "read": [
+   "旌对旆，盖对幢。故国对他邦。",
+   "千山对万水，九泽对三江。",
+   "山岌岌，水淙淙。鼓振对钟撞。",
+   "清风生酒舍，皓月照书窗。",
+   "阵上倒戈辛纣战，道旁系剑子婴降。",
+   "夏日池塘，出没浴波鸥对对；春风帘幕，往来营垒燕双双。"
+  ],
+  "note": [
+   "旌jing1 对dui4 旆pei4 盖gai4 对dui4 幢chuang2 故gu4 国guo2 对dui4 他ta1 邦bang1",
+   "千qian1 山shan1 对dui4 万wan4 水shui3 九jiu3 泽ze2 对dui4 三san1 江jiang1",
+   "山shan1 岌ji2 岌ji2 水shui3 淙cong2 淙cong2 鼓gu3 振zhen4 对dui4 钟zhong1 撞zhuang4",
+   "清qing1 风feng1 生sheng1 酒jiu3 舍she3 皓hao4 月yue4 照zhao4 书shu1 窗chuang1",
+   "阵zhen4 上shang4 倒dao3 戈ge1 辛xin1 纣zhou4 战zhan4 道dao4 旁pang2 系xi4 剑jian4 子zi0 婴ying1 降xiang2",
+   "夏xia4 日ri4 池chi2 塘tang2 出chu1 没mo4 浴yu4 波bo1 鸥ou1 对dui4 对dui4 春chun1 风feng1 帘lian2 幕mu4 往wang3 来lai2 营ying2 垒lei3 燕yan4 双shuang1 双shuang1"
+  ],
+  "table": {
+   "倒": {
+    "线谱": "dao3",
+    "默认": "dao4",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   },
+   "降": {
+    "线谱": "xiang2",
+    "默认": "jiang4",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   },
+   "没": {
+    "线谱": "mo4",
+    "默认": "mei2",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
+ },
+ "009": {
+  "title": "三江 · 下",
+  "read": [
+   "铢对两，只对双。华岳对湘江。",
+   "朝车对禁鼓，宿火对寒缸。",
+   "青琐闼，碧纱窗。汉社对周邦。",
+   "笙箫鸣细细，钟鼓响摐摐。",
+   "主簿栖鸾名有览，治中展骥姓惟庞。",
+   "苏武牧羊，雪屡餐于北海；庄周活鲋，水必决于西江。"
+  ],
+  "note": [
+   "铢zhu1 对dui4 两liang3 只zhi3 对dui4 双shuang1 华hua4 岳yue4 对dui4 湘xiang1 江jiang1",
+   "朝chao2 车che1 对dui4 禁jin4 鼓gu3 宿su4 火huo3 对dui4 寒han2 缸gang1",
+   "青qing1 琐suo3 闼ta4 碧bi4 纱sha1 窗chuang1 汉han4 社she4 对dui4 周zhou1 邦bang1",
+   "笙sheng1 箫xiao1 鸣ming2 细xi4 细xi4 钟zhong1 鼓gu3 响xiang3 摐chuang1 摐chuang1",
+   "主zhu3 簿bu4 栖qi1 鸾luan2 名ming2 有you3 览lan3 治zhi4 中zhong1 展zhan3 骥ji4 姓xing4 惟wei2 庞pang2",
+   "苏su1 武wu3 牧mu4 羊yang2 雪xue3 屡lv3 餐can1 于yu2 北bei3 海hai3 庄zhuang1 周zhou1 活huo2 鲋fu4 水shui3 必bi4 决jue2 于yu2 西xi1 江jiang1"
+  ],
+  "table": {
+   "华": {
+    "线谱": "hua4",
+    "默认": "hua2",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
  }
 }

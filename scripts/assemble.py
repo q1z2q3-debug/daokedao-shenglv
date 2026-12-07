@@ -11,7 +11,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MID = os.path.join(ROOT, "音频", "中间")
 OUT = os.path.join(ROOT, "音频")
 TITLES = {1: "一东上", 2: "一东中", 3: "一东下",
-          4: "二冬上", 5: "二冬中", 6: "二冬下"}
+          4: "二冬上", 5: "二冬中", 6: "二冬下",
+          7: "三江上", 8: "三江中", 9: "三江下"}
 GAP, TAIL, HEAD_GAP = 800, 2800, 1200
 
 
