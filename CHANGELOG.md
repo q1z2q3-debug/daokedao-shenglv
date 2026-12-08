@@ -1,3 +1,18 @@
+## v0.16.0 · 一先入场（下卷开卷）
+
+- 一先三段 046–048 全交付：`scripts/data_046_048.py`、对图 `配图/lesson046–048.png`、
+  `docs/img/lesson046–048.jpg`（1040 宽 q84，85／88／84 KB）、线谱三份、音轨三条（60.0s／62.8s／60.3s）。
+- 底本核过四源（古诗文网／中华典藏／古文之家／武汉教育云）：三段起句「晴对雨／前对后／离对坎」一致；
+  取「**郏鄏**鼎」「**武城**弦」「**练**横树杪」（中华典藏与通行本同）。
+- 对图三课各三排：晴·雨／郏鄏鼎·武城弦／珠缀花梢·练横树杪；莺簧·蝶板／击石磬·观韦编／沽酒旆·卖鱼船；
+  苏武节·郑虔毡／枕中之客·壶中日月／挥戈退日·持管窥天。新增画具 `sun_clear`／`rain_sky`／`jiaying_ding`／
+  `wucheng_xian`／`dew_blossom`／`mist_tree`／`warbler_reeds`／`butterfly_pairs`／`stone_chime`／`bamboo_book`／
+  `wine_flag`／`fish_boat`／`suwu_staff`／`zhengqian_felt`／`pillow_dream`／`gourd_world`／`halberd_sun`／`tube_sky`。
+- 读音：`PYFIX` 补「朝」zhāo（046 春朝，春晨之义，原从默认 cháo）。
+- 音轨：二十四段 TTS（每课八段：报题＋六组正文＋末联拆二），装配沿用 tempo 0.70、`loudnorm=I=-18:TP=-1.5`；
+  ASR 逐课复核 046／048 全过，047 的「肩」「几」经单句探针证为 ASR 失准与对齐跳位。
+- 下卷自此开卷：046–090 属「下卷·下平声」，一先为下平第一韵。
+
 ## v0.15.0 · 十五删收上卷
 
 - 十五删三段 043–045 全交付：`scripts/data_043_045.py`、对图 `配图/lesson043–045.png`、
