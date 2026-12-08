@@ -1,3 +1,18 @@
+## v0.15.0 · 十五删收上卷
+
+- 十五删三段 043–045 全交付：`scripts/data_043_045.py`、对图 `配图/lesson043–045.png`、
+  `docs/img/lesson043–045.jpg`（1040 宽 q84，84／83／84 KB）、线谱三份、音轨三条（62.2s／61.1s／60.5s）。
+- 底本核过五源（古诗文网／中国孔子网／中华典藏／古文之家／澎湃定兴合诵）：三段起句「兴对废／犹对尚／姚对宋」一致；
+  取「山**垒垒**」（中华典藏作「山磊磊」）、「**奉璧**对探镮」（澎湃、喜马拉雅作「奉壁」为误字）、「探**镮**」读 huán。
+- 对图三课各三排：山垒垒·水潺潺／奉璧·探镮／苍鸿辞北塞·玄豹隐南山；雾髻·烟鬟／独鹤·双鹇／黄牛峡·金马山；
+  孔北海·谢东山／使越·征蛮／骁将白袍·小儿斑衣。新增画具 `mountain_layers`／`stream_curves`／`bi_stand`／
+  `geese_pass`／`gold_ring`／`leopard_mist`／`bun_mist`／`coil_mist`／`one_crane`／`two_pheasants`／`ox_gorge`／
+  `horse_mount`／`north_sea_hall`／`east_mountain`／`envoy_boat`／`army_camp`／`white_general`／`patched_child`。
+- 读音：`PYFIX` 补十五删 12 条（菅、镮、灞、悭、鹇、髻、鬟、窈、窕、濮、骁、还）；044「珠还」线谱由默认 hái 正作 huán。
+- 音轨：二十四段 TTS（每课八段：报题＋六组正文＋末联拆二），装配沿用 tempo 0.70、`loudnorm=I=-18:TP=-1.5`；
+  ASR 逐课复核，043 的「兴」经单句探针判为 ASR 鼻音尾弱项，其余皆同音误记。
+- 上卷至此收齐：001–045 共四十五课，九十课过半。
+
 ## v0.14.0 · 十四寒入场
 
 - 十四寒三段 040–042 全交付：`scripts/data_040_042.py`、对图 `配图/lesson040–042.png`、
