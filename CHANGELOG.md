@@ -1,3 +1,16 @@
+## v0.13.0 · 十三元入场
+
+- 十三元三段 037–039 全交付：`scripts/data_037_039.py`、对图 `配图/lesson037–039.png`、
+  `docs/img/lesson037–039.jpg`（1040 宽 q84，86／85／82 KB）、线谱三份、音轨三条（58.5s／61.3s／61.4s）。
+- 底本核过五源（汉典古籍／古诗文网／中华典藏／古文之家／国学典籍）：三段起句「幽对显／儿对女／歌对舞」一致；
+  取通行本「苏子黄岗游**赤壁**」（古诗文网作「绝壁」）。
+- 对图三课各三排：柳岸桃源·范甑袁门·诣阙出关；高楼邃阁·赤豹玄猿·黄岗赤壁石家金谷；
+  雨骤云屯·刘向阁李膺门·齐蝉蜀鸟。新增画具 `willow_shore`／`_willow_tree`／`peach_spring`／`dust_pot`／
+  `snow_door`／`jue_book`／`chu_guan`／`high_tower`／`deep_pavilion`／`leopard`／`ape`／`cliff_moon`／
+  `golden_valley`／`library_pavilion`／`crowd_door`／`cicada`。
+- 读音：`PYFIX` 补十三元 13 条（甑 zèng、诣 yì、匏 páo、埙 xūn、骑 jì、岗 gǎng、豚 tún、唳 lì、筠 yún 等）；
+  「匏巴」喂「匏」、「妃子骑」喂「骥」证 jì。
+- ASR 复核：037、038 全过；039 报「筠」异音（yún 回读 jūn），与 032 松筠同一弱项，判为 ASR 误听。
 ## v0.12.0 · 十二文入场
 
 - 十二文三段 034–036 全交付：`scripts/data_034_036.py`、对图 `配图/lesson034–036.png`、
