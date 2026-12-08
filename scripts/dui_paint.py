@@ -8508,6 +8508,30 @@ def lessons():
             (equinox_solstice, "春分夏至", wings_hair, "双凤九牛"),
             (hat_robe, "牧笠征袍", yuan_hong, "鹓鸿之序"),
         ]),
+        79: ("十二侵 · 上", "下平十二侵", "上", [
+            (w_brow_eye, "眉对目 · 口对心",
+             duo(qin, zheng), "锦瑟 · 瑶琴"),
+            (duo(hoe_man, angler), "晓耕 · 寒钓",
+             w_anvil_flute, "晚笛 · 秋砧"),
+            (duo(pine, bamboo, w_two_fig), "松竹 · 闵损曾参",
+             duo(ding, qin, jade_bi, coins), "击缶挥琴 · 泣玉辞金"),
+        ]),
+        80: ("十二侵 · 中", "下平十二侵", "中", [
+            (duo(lambda d, b: beast(d, b, (176, 158, 132)), bird), "野兽 · 山禽",
+             duo(w_ox, horse), "犍牛 · 牝马"),
+            (duo(stream, mountain_steep), "水浅 · 山深",
+             duo(qin, zheng), "曾点瑟 · 戴逵琴"),
+            (duo(jade_bi, coins, blossom, willow), "璞玉浑金 · 红绿",
+             duo(rain, hall_wind, water_clock, sun), "剪爪披襟 · 寸阴千金"),
+        ]),
+        81: ("十二侵 · 下", "下平十二侵", "下", [
+            (duo(bamboo, sword), "丝竹 · 剑琴",
+             duo(qin, scroll), "素志 · 丹心"),
+            (duo(tiger, w_dragon_long), "虎啸 · 龙吟",
+             duo(jade_bi, coins), "子罕玉 · 不疑金"),
+            (duo(paixiao, rain), "邹吹律 · 傅为霖",
+             duo(cuckoo, peacock, tang_drum, ivory_chopsticks), "子规孔雀 · 系粽穿针"),
+        ]),
         76: ("十一尤 · 上", "下平十一尤", "上", [
             (duo(seal_ribbon, hat, tea_wine), "荣辱喜忧 · 夜宴春游",
              w_pass_water, "燕关对楚水"),
@@ -8658,6 +8682,52 @@ def lessons():
             (cicada, "齐蝉", cuckoo, "蜀鸟"),
         ]),
     }
+
+
+
+def w_brow_eye(d, box):
+    """眉对目，口对心。"""
+    line(d, box, [(0.06, 0.780), (0.94, 0.780)], col=INK2, w=1, a=150)
+    for dy in (0.0, 0.16):
+        cy = 0.450 + dy
+        d.arc([P(box, 0.120, cy - 0.030), P(box, 0.430, cy + 0.070)], start=196, end=344,
+              fill=(92, 80, 66, 222), width=5)
+    ex, cy = 0.700, 0.520
+    d.arc([P(box, ex - 0.160, cy - 0.014), P(box, ex + 0.160, cy + 0.128)], start=184, end=356,
+          fill=(92, 80, 66, 222), width=3)
+    d.ellipse([P(box, ex - 0.086, cy), P(box, ex + 0.086, cy + 0.086)],
+              fill=(250, 248, 238, 232), outline=(150, 142, 124, 206), width=2)
+    d.ellipse([P(box, ex - 0.032, cy + 0.018), P(box, ex + 0.032, cy + 0.072)],
+              fill=(72, 66, 52, 235), outline=None, width=0)
+    d.ellipse([P(box, ex - 0.010, cy + 0.028), P(box, ex + 0.006, cy + 0.042)],
+              fill=(252, 250, 242, 226), outline=None, width=0)
+
+
+def w_anvil_flute(d, box):
+    """晚笛对秋砧。"""
+    line(d, box, [(0.06, 0.790), (0.94, 0.790)], col=INK2, w=1, a=150)
+    poly(d, box, [(0.070, 0.690), (0.400, 0.628), (0.408, 0.654), (0.078, 0.716)],
+         fill=(198, 172, 128), outline=(150, 126, 88), w=2, a=222)
+    for k in range(6):
+        x = 0.120 + k * 0.044
+        line(d, box, [(x, 0.678 - k * 0.006), (x + 0.004, 0.702 - k * 0.006)], col=(130, 106, 74), w=1, a=200)
+    poly(d, box, [(0.560, 0.790), (0.616, 0.620), (0.790, 0.620), (0.846, 0.790)],
+         fill=(180, 176, 160), outline=(132, 128, 112), w=2, a=224)
+    d.rectangle([P(box, 0.612, 0.578), P(box, 0.794, 0.624)], fill=(234, 228, 212, 228),
+                outline=(178, 172, 154, 208), width=1)
+    poly(d, box, [(0.706, 0.440), (0.768, 0.440), (0.758, 0.540), (0.714, 0.540)],
+         fill=(150, 124, 96), outline=(110, 88, 66), w=2, a=222)
+    line(d, box, [(0.738, 0.440), (0.730, 0.360)], col=(110, 88, 66), w=3, a=210)
+
+
+def w_two_fig(d, box):
+    """闵损对曾参：两位拱手儒生。"""
+    line(d, box, [(0.06, 0.800), (0.94, 0.800)], col=INK2, w=1, a=150)
+    figure(d, box, 0.300, 0.800, 0.50, robe=WASH["clay"], hat=True)
+    figure(d, box, 0.700, 0.800, 0.54, robe=WASH["olive"], hat=True)
+    for cx in (0.300, 0.700):
+        line(d, box, [(cx, 0.560), (cx - 0.026, 0.500)], col=(196, 190, 172), w=1, a=160)
+
 
 
 def main():
