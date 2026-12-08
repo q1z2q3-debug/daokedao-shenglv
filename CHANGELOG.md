@@ -1,3 +1,20 @@
+## v0.20.0 · 五歌入场（下卷第五韵）
+
+- 五歌三段 058–060 全交付：`scripts/data_058_060.py`、对图 `配图/lesson058–060.png`、
+  `docs/img/lesson058–060.jpg`（1040 宽 q84）、线谱三份、音轨三条（60.1s／62.4s／60.2s，男女对读）。
+- 底本核过六源（汉典古籍／古诗文网／中华典藏／古文之家／中华古诗文／喜马拉雅），三段一致；
+  异文两处：段一「柳线任风**搓**」（汉典作「风槎」，余五源作搓，取搓 cuō）、末联「万**顷**烟波」（汉典作「万倾」，取顷 qǐng）。
+- 对图六格十八物：山对水海对河·雪竹对烟萝／琴再抚剑重磨·媚柳对枯荷／欹醉帽烂樵柯·山寺云岭江楼烟波；
+  繁对简少对多·里咏对途歌／银鹿对铜驼·刺史鸭将军鹅／垂亸柳长新荷·水帘无人卷月镜何匠磨；
+  霜对露浪对波·径菊对池荷／放鹤对观鹅·史才刀笔／种橘寄梅·村童推笠溪叟晒蓑。
+  新增画具 `mount_river`／`snow_bamboo`／`qin_sword`／`willow_lotus`／`drunk_chess`／`temple_tower`／
+  `dense_sparse`／`lane_road_song`／`deer_camel`／`duck_goose`／`willow_bend_lotus`／`water_curtain_moon`／
+  `frost_waves`／`path_chrys_pool_lotus`／`release_crane_watch_goose`／`history_brush`／
+  `plant_orange_send_plum`／`child_hat_angler_coat` 共十八种，另立通用件 `lotus_leaf`（有缺之荷）、
+  `lotus_bud`（莲苞）。
+- 音轨：沿用男女对读八段制；「欹」「亸」「镜」「临」四处以同音字替读（页面仍作原字），ASR 归零。
+- 读音：`欹` 入 PYFIX 作 qī（旧作 yī，页面已改）；生僻字入 PYFIX：欹、亸、搓、蔺、沼、阑、叟、蓑。另出 `音频/注音-058-060.md`。
+
 ## v0.19.0 · 四豪入场（下卷第四韵）
 
 - 四豪三段 055–057 全交付：`scripts/data_055_057.py`、对图 `配图/lesson055–057.png`、
