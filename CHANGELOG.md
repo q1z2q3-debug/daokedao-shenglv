@@ -1,3 +1,22 @@
+## v0.21.0 · 六麻入场（下卷第六韵）
+
+- 六麻三段 061–063 全交付：`scripts/data_061_063.py`、对图 `配图/lesson061–063.png`、
+  `docs/img/lesson061–063.jpg`（1040 宽 q84）、线谱三份、音轨三条（60.7s／63.5s／60.9s，男女对读）。
+- 底本核过六源（菏泽教育平台／喜马拉雅／国学大师／武汉教育云／古诗文网两处），三段一致；
+  异文定夺：「赪鳞」（或作頳鳞，取赪 chēng）、「鹭立岸头沙」（国学大师作崖头沙，取岸头）、
+  「卢仝」（或作卢同，取仝 tóng）、「汨水」（或作汩水，取汨 mì）。
+- 对图六格十八物：松对柏·缕对麻／蚁阵对蜂衙·赪鳞对白鹭／梧堕叶杏开花·城头筚篥江上琵琶；
+  凸对凹·翠竹对黄花／煮酒对烹茶·鱼游池面鹭立岸沙／陶令秫邵平瓜·竹根壶桐叶盏；
+  落日对流霞·柏叶对松花／驰驿骑泛仙槎·碧玉对丹砂／设桥送笋开道还瓜·书箧琴囊药炉茶鼎。
+  新增画具 `pine_cypress`／`thread_hemp`／`ant_bees`／`fish_egret`／`wine_tea_named`／`wutong_apricot`／
+  `bili_pipa`／`convex_concave`／`bamboo_chrys`／`wine_pot_tea_stove`／`fish_egret_shore`／`sorghum_melon`／
+  `bamboo_leaf_cup`／`sunset_cloud`／`cypress_pine_flower`／`courier_boat`／`jade_cinnabar`／
+  `bridge_shoot_melon`／`book_case_stove`。
+- 音轨：替读赪→撑、秫→熟、槎→茶、汨→密、竟→静、侵→钦、度→杜、迟→池；ASR 复核 062 零异音，
+  061／063 各余 2 处鼻尾类误听（侵→清、筚篥→碧绿、竟→晋、汨→溺），已在验收表标存疑。
+- PYFIX 增赪／衙／笳／筚／篥／菽／秫／畦／啜／槎／箧／谪／汨，另校 061「长」zhǎng、063「还」huán、「长」cháng。
+- 总站同步至 63 课。
+
 ## v0.20.0 · 五歌入场（下卷第五韵）
 
 - 五歌三段 058–060 全交付：`scripts/data_058_060.py`、对图 `配图/lesson058–060.png`、
