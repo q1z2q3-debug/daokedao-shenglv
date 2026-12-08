@@ -1,3 +1,18 @@
+## v0.19.0 · 四豪入场（下卷第四韵）
+
+- 四豪三段 055–057 全交付：`scripts/data_055_057.py`、对图 `配图/lesson055–057.png`、
+  `docs/img/lesson055–057.jpg`（1040 宽 q84）、线谱三份、音轨三条（63.1s／59.4s／61.4s）。
+- 底本核过四源（汉典古籍／古诗文网／诗词汇／古文之家）：三段起句「琴对瑟／刑对赏／瓜对果」与末联一致；
+  异文「餔糟」与「哺糟」「馎糟」取**餔**（《诗词汇》按语：「哺」为去声，平仄不谐），「荣引鹓鸿之序」与「荣列」取**引**。
+- 对图三课各三排：琴瑟·剑刀／峨冠博带·蚕缫／淇澳竹·武陵桃；破斧征袍／梧桐橘柚／枳棘蓬蒿／橄榄葡萄／书舍酒楼／拱北朝东；
+  瓜果·犬子羊羔／春分夏至·双凤九牛／牧笠征袍·鹓鸿之序。新增画具 `qin_se`／`sword_sabre`／`guan_robe`／`silk_reel`／
+  `qi_bamboo`／`wuling_peach`／`axe_robe`／`wutong_citrus`／`thorn_weed`／`olive_grape`／`hut_tower`／`stars_east`／
+  `melon_fruit`／`pup_lamb`／`equinox_solstice`／`wings_hair`／`hat_robe`／`yuan_hong`，共十八种；
+  另立画具 `lens`（梭形叶）、`bloom5`（五瓣花）、`eave`（出檐）、`bird_wing`（展翅鸟），四豪诸图各得其用。
+- 音轨沿用男女对读，`scripts/assemble.py` 的 `TITLES` 补 55–57。
+- 读音：056「朝」、057「荣」两处 TTS 失准，加注拼音重录后回正；ASR 三课零异音。
+  生僻字入 PYFIX：兕、猱、缫、澳、餔、椽、枳、殚、鹓、羔。另出 `音频/注音-055-057.md`。
+
 ## v0.18.0 · 三肴入场（下卷第三韵）
 
 - 三肴三段 052–054 全交付：`scripts/data_052_054.py`、对图 `配图/lesson052–054.png`、
