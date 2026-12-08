@@ -1020,5 +1020,157 @@
     "why": "待验：先单句探针，回读不对才换"
    }
   }
+ },
+ "037": {
+  "title": "十三元 · 上",
+  "read": [
+   "幽对显，寂对喧，柳岸对桃源。",
+   "莺朋对燕友，早暮对寒暄。",
+   "鱼跃沼，鹤乘轩，醉胆对吟魂。",
+   "轻尘生范甑，积雪拥袁门。",
+   "缕缕轻烟芳草渡，丝丝微雨杏花村。",
+   "诣阙王通，献太平十二策；出关老子，著道德五千言。"
+  ],
+  "note": [
+   "幽you1 对dui4 显xian3 寂ji4 对dui4 喧xuan1 柳liu3 岸an4 对dui4 桃tao2 源yuan2",
+   "莺ying1 朋peng2 对dui4 燕yan4 友you3 早zao3 暮mu4 对dui4 寒han2 暄xuan1",
+   "鱼yu2 跃yue4 沼zhao3 鹤he4 乘cheng2 轩xuan1 醉zui4 胆dan3 对dui4 吟yin2 魂hun2",
+   "轻qing1 尘chen2 生sheng1 范fan4 甑zeng4 积ji1 雪xue3 拥yong1 袁yuan2 门men2",
+   "缕lv3 缕lv3 轻qing1 烟yan1 芳fang1 草cao3 渡du4 丝si1 丝si1 微wei1 雨yu3 杏xing4 花hua1 村cun1",
+   "诣yi4 阙que1 王wang2 通tong1 献xian4 太tai4 平ping2 十shi2 二er4 策ce4 出chu1 关guan1 老lao3 子zi0 著zhu4 道dao4 德de2 五wu3 千qian1 言yan2"
+  ],
+  "table": {}
+ },
+ "038": {
+  "title": "十三元 · 中",
+  "read": [
+   "儿对女，子对孙，药圃对花村。",
+   "高楼对邃阁，赤豹对玄猿。",
+   "妃子骑，夫人轩，旷野对平原。",
+   "匏巴能鼓瑟，伯氏善吹埙。",
+   "馥馥早梅思驿使，萋萋芳草怨王孙。",
+   "秋夕月明，苏子黄岗游赤壁；春朝花发，石家金谷启芳园。"
+  ],
+  "note": [
+   "儿er2 对dui4 女nv3 子zi3 对dui4 孙sun1 药yao4 圃pu3 对dui4 花hua1 村cun1",
+   "高gao1 楼lou2 对dui4 邃sui4 阁ge2 赤chi4 豹bao4 对dui4 玄xuan2 猿yuan2",
+   "妃fei1 子zi3 骑ji4 夫fu1 人ren2 轩xuan1 旷kuang4 野ye3 对dui4 平ping2 原yuan2",
+   "匏pao2 巴ba1 能neng2 鼓gu3 瑟se4 伯bo2 氏shi4 善shan4 吹chui1 埙xun1",
+   "馥fu4 馥fu4 早zao3 梅mei2 思si1 驿yi4 使shi3 萋qi1 萋qi1 芳fang1 草cao3 怨yuan4 王wang2 孙sun1",
+   "秋qiu1 夕xi1 月yue4 明ming2 苏su1 子zi3 黄huang2 岗gang3 游you2 赤chi4 壁bi4 春chun1 朝chao2 花hua1 发fa1 石shi2 家jia1 金jin1 谷gu3 启qi3 芳fang1 园yuan2"
+  ],
+  "table": {
+   "子": {
+    "线谱": "zi3",
+    "默认": "zi",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   },
+   "骑": {
+    "线谱": "ji4",
+    "默认": "qi2",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
+ },
+ "039": {
+  "title": "十三元 · 下",
+  "read": [
+   "歌对舞，德对恩，犬马对鸡豚。",
+   "龙池对凤沼，雨骤对云屯。",
+   "刘向阁，李膺门，唳鹤对啼猿。",
+   "柳摇春白昼，梅弄月黄昏。",
+   "岁冷松筠皆有节，春喧桃李本无言。",
+   "噪晚齐蝉，岁岁秋来泣恨；啼宵蜀鸟，年年春去伤魂。"
+  ],
+  "note": [
+   "歌ge1 对dui4 舞wu3 德de2 对dui4 恩en1 犬quan3 马ma3 对dui4 鸡ji1 豚tun2",
+   "龙long2 池chi2 对dui4 凤feng4 沼zhao3 雨yu3 骤zhou4 对dui4 云yun2 屯tun2",
+   "刘liu2 向xiang4 阁ge2 李li3 膺ying1 门men2 唳li4 鹤he4 对dui4 啼ti2 猿yuan2",
+   "柳liu3 摇yao2 春chun1 白bai2 昼zhou4 梅mei2 弄nong4 月yue4 黄huang2 昏hun1",
+   "岁sui4 冷leng3 松song1 筠yun2 皆jie1 有you3 节jie2 春chun1 喧xuan1 桃tao2 李li3 本ben3 无wu2 言yan2",
+   "噪zao4 晚wan3 齐qi2 蝉chan2 岁sui4 岁sui4 秋qiu1 来lai2 泣qi4 恨hen4 啼ti2 宵xiao1 蜀shu3 鸟niao3 年nian2 年nian2 春chun1 去qu4 伤shang1 魂hun2"
+  ],
+  "table": {}
+ },
+ "040": {
+  "title": "十四寒 · 上",
+  "read": [
+   "多对少，易对难，虎踞对龙蟠。",
+   "龙舟对凤辇，白鹤对青鸾。",
+   "风淅淅，露漙漙，绣毂对雕鞍。",
+   "鱼游荷叶沼，鹭立蓼花滩。",
+   "有酒阮貂奚用解，无鱼冯铗必须弹。",
+   "丁固梦松，柯叶忽然生腹上；文郎画竹，枝梢倏尔长毫端。"
+  ],
+  "note": [
+   "多duo1 对dui4 少shao3 易yi4 对dui4 难nan2 虎hu3 踞ju4 对dui4 龙long2 蟠pan2",
+   "龙long2 舟zhou1 对dui4 凤feng4 辇nian3 白bai2 鹤he4 对dui4 青qing1 鸾luan2",
+   "风feng1 淅xi1 淅xi1 露lu4 漙tuan2 漙tuan2 绣xiu4 毂gu3 对dui4 雕diao1 鞍an1",
+   "鱼yu2 游you2 荷he2 叶ye4 沼zhao3 鹭lu4 立li4 蓼liao3 花hua1 滩tan1",
+   "有you3 酒jiu3 阮ruan3 貂diao1 奚xi1 用yong4 解jie3 无wu2 鱼yu2 冯feng2 铗jia2 必bi4 须xu1 弹dan4",
+   "丁ding1 固gu4 梦meng4 松song1 柯ke1 叶ye4 忽hu1 然ran2 生sheng1 腹fu4 上shang4 文wen2 郎lang2 画hua4 竹zhu2 枝zhi1 梢shao1 倏shu1 尔er3 长zhang3 毫hao2 端duan1"
+  ],
+  "table": {}
+ },
+ "041": {
+  "title": "十四寒 · 中",
+  "read": [
+   "寒对暑，湿对干，鲁隐对齐桓。",
+   "寒毡对暖席，夜饮对晨餐。",
+   "叔子带，仲由冠，郏鄏对邯郸。",
+   "嘉禾忧夏旱，衰柳耐秋寒。",
+   "杨柳绿遮元亮宅，杏花红映仲尼坛。",
+   "江水流长，环绕似青罗带；海蟾轮满，澄明如白玉盘。"
+  ],
+  "note": [
+   "寒han2 对dui4 暑shu3 湿shi1 对dui4 干gan4 鲁lu3 隐yin3 对dui4 齐qi2 桓huan2",
+   "寒han2 毡zhan1 对dui4 暖nuan3 席xi2 夜ye4 饮yin3 对dui4 晨chen2 餐can1",
+   "叔shu1 子zi0 带dai4 仲zhong4 由you2 冠guan1 郏jia2 鄏ru3 对dui4 邯han2 郸dan1",
+   "嘉jia1 禾he2 忧you1 夏xia4 旱han4 衰shuai1 柳liu3 耐nai4 秋qiu1 寒han2",
+   "杨yang2 柳liu3 绿lv4 遮zhe1 元yuan2 亮liang4 宅zhai2 杏xing4 花hua1 红hong2 映ying4 仲zhong4 尼ni2 坛tan2",
+   "江jiang1 水shui3 流liu2 长zhang3 环huan2 绕rao4 似shi4 青qing1 罗luo2 带dai4 海hai3 蟾chan2 轮lun2 满man3 澄cheng2 明ming2 如ru2 白bai2 玉yu4 盘pan2"
+  ],
+  "table": {}
+ },
+ "042": {
+  "title": "十四寒 · 下",
+  "read": [
+   "横对竖，窄对宽，黑志对弹丸。",
+   "朱帘对画栋，彩槛对雕栏。",
+   "春既老，夜将阑，百辟对千官。",
+   "怀仁称足足，抱义美般般。",
+   "好马君王曾市骨，食猪处士仅思肝。",
+   "世仰双仙，元礼舟中携郭泰；人称连璧，夏侯车上并潘安。"
+  ],
+  "note": [
+   "横heng2 对dui4 竖shu4 窄zhai3 对dui4 宽kuan1 黑hei1 志zhi4 对dui4 弹dan4 丸wan2",
+   "朱zhu1 帘lian2 对dui4 画hua4 栋dong4 彩cai3 槛jian4 对dui4 雕diao1 栏lan2",
+   "春chun1 既ji4 老lao3 夜ye4 将jiang1 阑lan2 百bai3 辟bi4 对dui4 千qian1 官guan1",
+   "怀huai2 仁ren2 称cheng1 足zu2 足zu2 抱bao4 义yi4 美mei3 般ban1 般ban1",
+   "好hao3 马ma3 君jun1 王wang2 曾ceng2 市shi4 骨gu3 食shi2 猪zhu1 处chu3 士shi4 仅jin3 思si1 肝gan1",
+   "世shi4 仰yang3 双shuang1 仙xian1 元yuan2 礼li3 舟zhou1 中zhong1 携xie2 郭guo1 泰tai4 人ren2 称cheng1 连lian2 璧bi4 夏xia4 侯hou2 车che1 上shang4 并bing4 潘pan1 安an1"
+  ],
+  "table": {
+   "槛": {
+    "线谱": "jian4",
+    "默认": "kan3",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   },
+   "辟": {
+    "线谱": "bi4",
+    "默认": "pi4",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   },
+   "处": {
+    "线谱": "chu3",
+    "默认": "chu4",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
  }
 }
