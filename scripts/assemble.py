@@ -25,7 +25,8 @@ TITLES = {1: "一东上", 2: "一东中", 3: "一东下",
           37: "十三元上", 38: "十三元中", 39: "十三元下",
           40: "十四寒上", 41: "十四寒中", 42: "十四寒下",
           43: "十五删上", 44: "十五删中", 45: "十五删下",
-          46: "一先上", 47: "一先中", 48: "一先下"}
+          46: "一先上", 47: "一先中", 48: "一先下",
+          49: "二萧上", 50: "二萧中", 51: "二萧下"}
 GAP, TAIL, HEAD_GAP = 800, 2800, 1200
 
 
@@ -41,7 +42,7 @@ def trim(a, thr=-45, pad=180):
 
 def cues(no):
     files = sorted(f for f in os.listdir(MID) if f.startswith(f"{no:03d}-") and "-raw" not in f)
-    order = {k: i for i, k in enumerate("tabcdef")}
+    order = {k: i for i, k in enumerate("tabcdefgh")}
     return sorted(files, key=lambda f: order.get(f.split("-")[1][0], 9))
 
 

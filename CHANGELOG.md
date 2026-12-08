@@ -1,3 +1,17 @@
+## v0.17.0 · 二萧入场（下卷第二韵）
+
+- 二萧三段 049–051 全交付：`scripts/data_049_051.py`、对图 `配图/lesson049–051.png`、
+  `docs/img/lesson049–051.jpg`（1040 宽 q84，85／77／83 KB）、线谱三份、音轨三条（61.0s／61.8s／61.2s）。
+- 底本核过四源（子夜星／武汉教育云／AcFun／抖音百科）：三段起句「恭对慢／开对落／班对马」与末联一致，无重大异文。
+- 对图三课各三排：松轩·竹槛／明蟾·骤雨／红蓼岸·绿杨桥；羞攘臂·懒折腰／范甑·颜瓢／南陌草青·东堂蕉绿；
+  雷声·电影／总角·垂髫／幽寺寻僧·长亭送客。新增画具 `pine_window`／`bamboo_rail`／`moon_allnight`／
+  `sudden_rain`／`egret_reeds`／`duck_bridge`／`rolled_sleeve`／`straight_waist`／`dusty_pot`／`empty_ladle`／
+  `spring_grass`／`banana_shade`／`thunder_cloud`／`flash_light`／`child_horns`／`child_loose`／
+  `temple_gate`／`pavilion_farewell`，共十八种。
+- **音轨改男女对读**（承用户 045 课末句女声之评）：报题男声，正句各组男读上句、女接下句，末联上句男、下句女；
+  `scripts/assemble.py` 的 `TITLES` 补 49–51，段序扩到 h。
+- 注音稿 `音频/注音-049-051.md`；PYFIX 补 槛 jiàn、朝 zhāo、骑 jì、兴 xìng。
+
 ## v0.16.0 · 一先入场（下卷开卷）
 
 - 一先三段 046–048 全交付：`scripts/data_046_048.py`、对图 `配图/lesson046–048.png`、
