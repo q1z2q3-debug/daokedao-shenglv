@@ -1466,6 +1466,234 @@ def willow_lane(d, box):
         ellipse(d, box, 0.30 + k * 0.08, 0.76, 0.012, 0.010, fill=(196, 150, 148), outline=None, w=0, a=200)
 
 
+
+# ---------- 八齐（022–024） ----------
+
+def star_north(d, box):
+    """星拱北：众星围北极。"""
+    line(d, box, [(0.10, 0.80), (0.90, 0.80)], col=INK2, w=1, a=90)
+    ellipse(d, box, 0.50, 0.34, 0.020, 0.020, fill=(228, 196, 120), outline=(196, 160, 92), w=1, a=220)
+    for k in range(12):
+        ang = k * math.pi / 6
+        x = 0.50 + 0.26 * math.cos(ang)
+        y = 0.34 + 0.17 * math.sin(ang)
+        ellipse(d, box, x, y, 0.013, 0.013, fill=(120, 124, 132), outline=None, w=0, a=210)
+    for k in range(6):
+        t = k / 5
+        line(d, box, [(0.50 + 0.16 * t, 0.44), (0.50 + 0.18 * t, 0.50)], col=(150, 120, 80), w=1, a=140)
+
+
+def moon_west(d, box):
+    """月流西：月已偏西。"""
+    line(d, box, [(0.10, 0.82), (0.90, 0.82)], col=INK2, w=1, a=110)
+    ellipse(d, box, 0.76, 0.36, 0.055, 0.055, fill=(240, 232, 200), outline=(206, 196, 160), w=2, a=225)
+    ellipse(d, box, 0.795, 0.355, 0.038, 0.040, fill=(249, 246, 236), outline=None, w=0, a=225)
+    for k in range(3):
+        pts = [(0.62 - k * 0.02, 0.30 + k * 0.03), (0.72 - k * 0.02, 0.30 + k * 0.03)]
+        line(d, box, pts, col=(160, 156, 140), w=3, a=120 + k * 20)
+
+
+def duck_short(d, box):
+    """凫短：短腿野鸭浮水。"""
+    line(d, box, [(0.10, 0.66), (0.90, 0.66)], col=(150, 160, 150), w=1, a=90)
+    ellipse(d, box, 0.48, 0.60, 0.130, 0.048, fill=(176, 168, 150), outline=INK, w=2, a=215)
+    ellipse(d, box, 0.63, 0.50, 0.038, 0.032, fill=(170, 162, 146), outline=INK, w=2, a=215)
+    poly(d, box, [(0.655, 0.50), (0.70, 0.497), (0.655, 0.515)], fill=(190, 150, 100), outline=INK, w=1, a=195)
+    ellipse(d, box, 0.64, 0.492, 0.007, 0.007, fill=INK, outline=None, w=0, a=220)
+    for dx in (-0.03, 0.03):
+        line(d, box, [(0.48 + dx, 0.64), (0.48 + dx, 0.70)], col=(190, 150, 100), w=2, a=190)
+
+
+def peony_butterfly(d, box):
+    """芍药丛中蝴蝶舞。"""
+    line(d, box, [(0.10, 0.80), (0.90, 0.80)], col=INK2, w=1, a=100)
+    for k, (x, y, sc) in enumerate(((0.26, 0.68, 1.0), (0.46, 0.72, 0.85), (0.66, 0.66, 0.95))):
+        line(d, box, [(x, y + 0.02 * sc), (x, 0.80)], col=(120, 140, 108), w=2, a=175)
+        for j in range(6):
+            ang = j * math.pi / 3 + 0.3
+            ellipse(d, box, x + 0.050 * sc * math.cos(ang), y + 0.040 * sc * math.sin(ang),
+                    0.034 * sc, 0.030 * sc, fill=(224, 174, 176), outline=(176, 128, 130), w=1, a=190)
+        ellipse(d, box, x, y, 0.022 * sc, 0.018 * sc, fill=(222, 196, 150), outline=None, w=0, a=200)
+    butterfly(d, box, (206, 174, 146))
+
+
+def crabapple_bird(d, box):
+    """海棠枝上子规啼。"""
+    line(d, box, [(0.10, 0.80), (0.90, 0.62)], col=(126, 104, 78), w=3, a=205)
+    for k, x in enumerate((0.26, 0.40, 0.54)):
+        yb = 0.80 - (x - 0.10) / 0.80 * 0.18
+        ellipse(d, box, x, yb - 0.055, 0.040, 0.034, fill=(228, 180, 174), outline=(180, 132, 130), w=1, a=190)
+        ellipse(d, box, x, yb - 0.055, 0.014, 0.012, fill=(214, 186, 140), outline=None, w=0, a=200)
+    # 子规栖枝：身、头、喙、尾
+    ellipse(d, box, 0.56, 0.52, 0.062, 0.040, fill=(154, 142, 128), outline=INK, w=2, a=215)
+    ellipse(d, box, 0.615, 0.465, 0.024, 0.021, fill=(150, 138, 126), outline=INK, w=2, a=210)
+    line(d, box, [(0.636, 0.463), (0.672, 0.458)], col=(190, 150, 100), w=2, a=195)
+    ellipse(d, box, 0.620, 0.457, 0.006, 0.006, fill=INK, outline=None, w=0, a=220)
+    line(d, box, [(0.500, 0.545), (0.432, 0.585)], col=(150, 138, 126), w=3, a=195)
+    for dx in (-0.006, 0.010):
+        line(d, box, [(0.560 + dx, 0.560), (0.558 + dx, 0.596)], col=(190, 150, 100), w=1, a=180)
+
+
+def jade_bi(d, box):
+    """白璧：中有好孔的圆玉。"""
+    line(d, box, [(0.10, 0.80), (0.90, 0.80)], col=INK2, w=1, a=120)
+    ellipse(d, box, 0.50, 0.52, 0.210, 0.210, fill=(240, 238, 226), outline=INK, w=2, a=215)
+    ellipse(d, box, 0.50, 0.52, 0.062, 0.062, fill=(249, 246, 236), outline=INK, w=2, a=210)
+    for k in range(8):
+        ang = k * math.pi / 4
+        ellipse(d, box, 0.50 + 0.135 * math.cos(ang), 0.52 + 0.135 * math.sin(ang),
+                0.013, 0.013, fill=(206, 200, 178), outline=None, w=0, a=180)
+
+
+def jade_gui(d, box):
+    """玄圭：上尖下方的黑玉。"""
+    line(d, box, [(0.10, 0.82), (0.90, 0.82)], col=INK2, w=1, a=120)
+    poly(d, box, [(0.50, 0.24), (0.62, 0.40), (0.62, 0.74), (0.38, 0.74), (0.38, 0.40)],
+         fill=(96, 98, 104), outline=INK, w=2, a=220)
+    for k in range(3):
+        line(d, box, [(0.41, 0.50 + k * 0.07), (0.59, 0.50 + k * 0.07)], col=(160, 162, 168), w=1, a=140)
+
+
+def guest_bed(d, box):
+    """徐稚榻：一张榻，墙上一钩。"""
+    for x in (0.30, 0.70):
+        line(d, box, [(x, 0.52), (x, 0.76)], col=(140, 120, 96), w=4, a=205)
+    poly(d, box, [(0.24, 0.50), (0.76, 0.50), (0.70, 0.56), (0.30, 0.56)],
+         fill=(214, 206, 186), outline=INK, w=2, a=215)
+    line(d, box, [(0.24, 0.50), (0.24, 0.42)], col=(140, 120, 96), w=3, a=190)
+    line(d, box, [(0.76, 0.50), (0.76, 0.42)], col=(140, 120, 96), w=3, a=190)
+    ellipse(d, box, 0.86, 0.34, 0.014, 0.014, fill=(150, 150, 146), outline=None, w=0, a=205)
+    line(d, box, [(0.86, 0.34), (0.86, 0.42)], col=(150, 150, 146), w=2, a=170)
+
+
+def siege_ladder(d, box):
+    """鲁班梯：云梯倚城。"""
+    for k, x in enumerate((0.34, 0.62)):
+        line(d, box, [(x - 0.10, 0.82), (x + 0.14, 0.30)], col=(140, 120, 96), w=3, a=205)
+    for k in range(7):
+        t = k / 6
+        ax, ay = 0.24 + 0.24 * t, 0.82 - 0.52 * t
+        bx, by = 0.52 + 0.24 * t, 0.82 - 0.52 * t
+        line(d, box, [(ax, ay), (bx, by)], col=(150, 130, 104), w=2, a=190)
+    poly(d, box, [(0.70, 0.30), (0.86, 0.30), (0.86, 0.82), (0.70, 0.82)], fill=(206, 200, 182), outline=INK, w=2, a=205)
+    for k in range(4):
+        line(d, box, [(0.70, 0.40 + k * 0.11), (0.86, 0.40 + k * 0.11)], col=INK2, w=1, a=140)
+
+
+def shears_hair(d, box):
+    """截发：剪与一缕发。"""
+    line(d, box, [(0.10, 0.82), (0.90, 0.82)], col=INK2, w=1, a=110)
+    for a in ((0.30, 0.34), (0.30, 0.34)):
+        pass
+    line(d, box, [(0.38, 0.34), (0.56, 0.62)], col=(120, 118, 116), w=3)
+    line(d, box, [(0.54, 0.34), (0.40, 0.62)], col=(120, 118, 116), w=3)
+    ellipse(d, box, 0.58, 0.34, 0.030, 0.022, fill=None, outline=(120, 118, 116), w=2, a=190)
+    ellipse(d, box, 0.34, 0.34, 0.030, 0.022, fill=None, outline=(120, 118, 116), w=2, a=190)
+    for k in range(4):
+        pts = [(0.66 - k * 0.01, 0.56 + k * 0.03), (0.74 + k * 0.01, 0.60 + k * 0.03), (0.70, 0.72 + k * 0.03)]
+        line(d, box, pts, col=(60, 56, 54), w=2, a=190 - k * 10)
+
+
+def loom_cut(d, box):
+    """断机：机上一匹布，中间断了。"""
+    line(d, box, [(0.14, 0.80), (0.86, 0.80)], col=(140, 120, 96), w=4, a=200)
+    poly(d, box, [(0.22, 0.34), (0.78, 0.34), (0.78, 0.40), (0.22, 0.40)], fill=(150, 130, 104), outline=INK, w=2, a=205)
+    poly(d, box, [(0.26, 0.44), (0.52, 0.44), (0.52, 0.72), (0.26, 0.72)], fill=(226, 214, 190), outline=INK, w=2, a=210)
+    poly(d, box, [(0.56, 0.44), (0.78, 0.44), (0.78, 0.72), (0.56, 0.72)], fill=(226, 214, 190), outline=INK, w=2, a=210)
+    for k in range(3):
+        line(d, box, [(0.29, 0.50 + k * 0.06), (0.49, 0.50 + k * 0.06)], col=INK2, w=1, a=140)
+        line(d, box, [(0.59, 0.50 + k * 0.06), (0.75, 0.50 + k * 0.06)], col=INK2, w=1, a=140)
+    line(d, box, [(0.535, 0.42), (0.545, 0.74)], col=(176, 90, 80), w=2, a=200)
+
+
+def bear(d, box):
+    """熊。"""
+    line(d, box, [(0.08, 0.82), (0.92, 0.82)], col=INK2, w=1, a=110)
+    ellipse(d, box, 0.52, 0.58, 0.170, 0.105, fill=(96, 92, 88), outline=INK, w=2, a=215)
+    ellipse(d, box, 0.31, 0.46, 0.072, 0.066, fill=(104, 100, 96), outline=INK, w=2, a=215)
+    for dx in (-0.032, 0.028):
+        ellipse(d, box, 0.31 + dx, 0.40, 0.022, 0.022, fill=(104, 100, 96), outline=INK, w=1, a=200)
+    ellipse(d, box, 0.285, 0.465, 0.008, 0.008, fill=INK, outline=None, w=0, a=220)
+    for x in (0.42, 0.56):
+        line(d, box, [(x, 0.66), (x, 0.80)], col=(92, 88, 84), w=5, a=210)
+
+
+def tiger(d, box):
+    """虎：侧身带斑纹。"""
+    line(d, box, [(0.08, 0.82), (0.92, 0.82)], col=INK2, w=1, a=110)
+    ellipse(d, box, 0.42, 0.62, 0.175, 0.078, fill=(198, 158, 98), outline=INK, w=2, a=215)
+    line(d, box, [(0.57, 0.60), (0.66, 0.56)], col=(198, 158, 98), w=10, a=215)
+    ellipse(d, box, 0.71, 0.54, 0.070, 0.058, fill=(202, 162, 102), outline=INK, w=2, a=215)
+    for dx in (-0.026, 0.024):
+        ellipse(d, box, 0.71 + dx, 0.487, 0.020, 0.018, fill=(202, 162, 102), outline=INK, w=1, a=200)
+    ellipse(d, box, 0.685, 0.535, 0.007, 0.007, fill=INK, outline=None, w=0, a=220)
+    for k in range(3):
+        line(d, box, [(0.720, 0.525 + k * 0.012), (0.762, 0.528 + k * 0.012)], col=INK2, w=1, a=140)
+    for k in range(5):
+        x = 0.32 + k * 0.055
+        line(d, box, [(x, 0.565), (x - 0.006, 0.625), (x, 0.675)], col=(58, 54, 50), w=2, a=190)
+    for x in (0.34, 0.46):
+        line(d, box, [(x, 0.69), (x, 0.80)], col=(192, 152, 94), w=6, a=210)
+    line(d, box, [(0.26, 0.60), (0.135, 0.50), (0.120, 0.58)], col=(198, 158, 98), w=4, a=205)
+
+
+def peacock(d, box):
+    """孔雀开屏：扇形羽，每羽一眼斑。"""
+    line(d, box, [(0.10, 0.84), (0.90, 0.84)], col=(150, 160, 150), w=1, a=90)
+    cx, cy = 0.50, 0.74
+    for k in range(9):
+        ang = math.pi * (0.10 + 0.80 * k / 8)
+        x2 = cx + 0.30 * math.cos(ang)
+        y2 = cy - 0.34 * math.sin(ang)
+        line(d, box, [(cx, cy - 0.06), (x2, y2)], col=(104, 138, 124), w=2, a=175)
+        ellipse(d, box, x2, y2, 0.030, 0.030, fill=(96, 148, 132), outline=(64, 108, 94), w=1, a=205)
+        ellipse(d, box, x2, y2, 0.013, 0.013, fill=(58, 92, 126), outline=None, w=0, a=210)
+    ellipse(d, box, cx, cy - 0.04, 0.052, 0.066, fill=(76, 106, 136), outline=INK, w=2, a=215)
+    ellipse(d, box, cx + 0.02, cy - 0.15, 0.020, 0.018, fill=(66, 98, 130), outline=INK, w=2, a=210)
+    line(d, box, [(cx + 0.034, cy - 0.152), (cx + 0.062, cy - 0.158)], col=(190, 150, 100), w=2, a=190)
+
+
+def cuckoo(d, box):
+    """杜鹃：枝上一只小鸟。"""
+    line(d, box, [(0.16, 0.72), (0.84, 0.66)], col=(126, 104, 78), w=3, a=200)
+    ellipse(d, box, 0.48, 0.56, 0.060, 0.040, fill=(160, 150, 136), outline=INK, w=2, a=215)
+    ellipse(d, box, 0.535, 0.50, 0.024, 0.020, fill=(150, 140, 128), outline=INK, w=2, a=210)
+    poly(d, box, [(0.555, 0.500), (0.60, 0.496), (0.555, 0.512)], fill=(190, 150, 100), outline=INK, w=1, a=195)
+    poly(d, box, [(0.43, 0.55), (0.36, 0.50), (0.38, 0.60)], fill=(150, 140, 128), outline=INK, w=1, a=190)
+    for k in range(2):
+        line(d, box, [(0.47 + k * 0.01, 0.60), (0.46 + k * 0.01, 0.66)], col=INK2, w=1, a=150)
+
+
+def horse_lane(d, box):
+    """闲骤玉骢游绮陌。"""
+    line(d, box, [(0.06, 0.82), (0.94, 0.82)], col=(150, 130, 104), w=2, a=190)
+    for k in range(5):
+        ellipse(d, box, 0.18 + k * 0.16, 0.76, 0.014, 0.011, fill=(196, 150, 148), outline=None, w=0, a=190)
+    horse(d, box, True)
+    figure(d, box, 0.22, 0.52, 0.95, robe=WASH["blue"])
+
+
+def curtain_pillow(d, box):
+    """闷欹珊枕掩香闺：帘半掩，佳人斜倚。"""
+    # 帘
+    poly(d, box, [(0.10, 0.20), (0.44, 0.20), (0.47, 0.36), (0.07, 0.36)], fill=(176, 158, 138), outline=INK, w=2, a=200)
+    for k in range(5):
+        line(d, box, [(0.10 + k * 0.028, 0.22), (0.11 + k * 0.028, 0.35)], col=(138, 120, 100), w=1, a=140)
+    line(d, box, [(0.10, 0.20), (0.44, 0.20)], col=(120, 104, 86), w=3, a=190)
+    # 矮榻
+    poly(d, box, [(0.16, 0.70), (0.80, 0.70), (0.84, 0.82), (0.12, 0.82)], fill=(212, 198, 174), outline=INK, w=2, a=210)
+    # 珊枕
+    ellipse(d, box, 0.26, 0.64, 0.090, 0.038, fill=(198, 152, 146), outline=INK, w=2, a=210)
+    # 佳人：斜倚，头枕在左
+    ellipse(d, box, 0.335, 0.585, 0.040, 0.042, fill=(238, 232, 218), outline=INK, w=2, a=210)
+    for k in range(2):
+        line(d, box, [(0.312 + k * 0.012, 0.556), (0.352 + k * 0.012, 0.556)], col=INK, w=2, a=200)
+    poly(d, box, [(0.360, 0.600), (0.620, 0.640), (0.640, 0.700), (0.330, 0.690)],
+         fill=(188, 202, 206), outline=INK, w=2, a=205)
+    line(d, box, [(0.390, 0.610), (0.520, 0.640)], col=(150, 168, 172), w=2, a=160)
+    line(d, box, [(0.600, 0.668), (0.700, 0.628)], col=(188, 202, 206), w=4, a=200)
+
+
 def lessons():
     return {
         1: ("一东 · 上", "上平一东", "上", [
@@ -1532,6 +1760,21 @@ def lessons():
             (sword_play, "舞剑", go_board, "围棋"),
             (ding, "汾水鼎", stele, "岘山碑"),
             (flowers, "花开红锦绣", stream, "水漾碧琉璃"),
+        ]),
+        22: ("八齐 · 上", "上平八齐", "上", [
+            (star_north, "星拱北", moon_west, "月流西"),
+            (crane, "鹤长", duck_short, "凫短"),
+            (peony_butterfly, "芍药丛中蝴蝶舞", crabapple_bird, "海棠枝上子规啼"),
+        ]),
+        23: ("八齐 · 中", "上平八齐", "中", [
+            (jade_bi, "白璧", jade_gui, "玄圭"),
+            (guest_bed, "徐稚榻", siege_ladder, "鲁班梯"),
+            (shears_hair, "截发", loom_cut, "断机"),
+        ]),
+        24: ("八齐 · 下", "上平八齐", "下", [
+            (bear, "熊", tiger, "虎"),
+            (peacock, "孔雀", cuckoo, "杜鹃"),
+            (horse_lane, "闲骤玉骢游绮陌", curtain_pillow, "闷欹珊枕掩香闺"),
         ]),
         19: ("七虞 · 上", "上平七虞", "上", [
             (lambda d, b: rabbit(d, b, True), "玉兔", sun_crow, "金乌"),
