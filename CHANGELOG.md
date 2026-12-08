@@ -1,3 +1,19 @@
+## v0.22.0 · 七阳入场（下卷第七韵）
+
+- 七阳三段 064–066 全交付：`scripts/data_064_066.py`、对图 `配图/lesson064–066.png`、
+  `docs/img/lesson064–066.jpg`（1040 宽 q84）、线谱三份、音轨三条（59.6s／60.0s／61.0s，男女对读）。
+- 底本核过四源（古诗文网两处／古诗词集／武汉教育云），三段一致，无异文。
+- 对图六格十八物：高对下短对长·柳影对花香／晚眺对晨妆·谢庄衣上雪潘岳鬓边霜／人浴兰汤端午·客斟菊酒重阳；
+  尧舜禹汤（四冕）·奇花对异卉／八叉手九回肠·一堤杨柳三径菊／闻鼓塞兵·听钟宫女；
+  荀孟老庄（四士）·亸柳对垂杨／仙宫梵宇小阁长廊·蟋蟀对螳螂／伍子酬剑·韩生窃香。
+  新增画具 `high_low`／`willow_bloom`／`dawn_dusk`／`snow_frost_hair`／`herb_bath`／`chrys_wine`／
+  `four_kings`／`odd_blooms`／`cross_hands`／`willow_chrys_path`／`drum_soldiers`／`bell_maid`／
+  `four_sages`／`bend_willow`／`temple_pavilion`／`two_insects`／`sword_gift`／`incense_theft`。
+- 音轨：替读绛→降、亸→朵、妆→桩、鬓→殡、听→厅；ASR 复核 066 零异音，064／065 各余 2 处韵尾类误听
+  （妆→钟、鬓边→鬓鬓、塞→色、听→镜），已在验收表标存疑。
+- PYFIX 增绛／眺／鬓／卉／塞（sài）／衮／亸／梵／霭／煌／韶。
+- 总站同步至 66 课。
+
 ## v0.21.0 · 六麻入场（下卷第六韵）
 
 - 六麻三段 061–063 全交付：`scripts/data_061_063.py`、对图 `配图/lesson061–063.png`、
