@@ -527,5 +527,86 @@
     "why": "待验：先单句探针，回读不对才换"
    }
   }
+ },
+ "019": {
+  "title": "七虞 · 上",
+  "read": [
+   "金对玉，宝对珠，玉兔对金乌。",
+   "孤舟对短棹，一雁对双凫。",
+   "横醉眼，捻吟须，李白对杨朱。",
+   "秋霜多过雁，夜月有啼乌。",
+   "日暖园林花易赏，雪寒村舍酒难沽。",
+   "人处岭南，善探巨象口中齿；客居江右，偶夺骊龙颔下珠。"
+  ],
+  "note": [
+   "金jin1 对dui4 玉yu4 宝bao3 对dui4 珠zhu1 玉yu4 兔tu4 对dui4 金jin1 乌wu1",
+   "孤gu1 舟zhou1 对dui4 短duan3 棹zhao4 一yi2 雁yan4 对dui4 双shuang1 凫fu2",
+   "横heng2 醉zui4 眼yan3 捻nian3 吟yin2 须xu1 李li3 白bai2 对dui4 杨yang2 朱zhu1",
+   "秋qiu1 霜shuang1 多duo1 过guo4 雁yan4 夜ye4 月yue4 有you3 啼ti2 乌wu1",
+   "日ri4 暖nuan3 园yuan2 林lin2 花hua1 易yi4 赏shang3 雪xue3 寒han2 村cun1 舍she4 酒jiu3 难nan2 沽gu1",
+   "人ren2 处chu4 岭ling3 南nan2 善shan4 探tan4 巨ju4 象xiang4 口kou3 中zhong1 齿chi3 客ke4 居ju1 江jiang1 右you4 偶ou3 夺duo2 骊li2 龙long2 颔han4 下xia4 珠zhu1"
+  ],
+  "table": {
+   "舍": {
+    "线谱": "she4",
+    "默认": "she3",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
+ },
+ "020": {
+  "title": "七虞 · 中",
+  "read": [
+   "贤对圣，智对愚，傅粉对施朱。",
+   "名缰对利锁，挈榼对提壶。",
+   "鸠哺子，燕调雏，石帐对郇厨。",
+   "烟轻笼岸柳，风急撼庭梧。",
+   "鸜眼一方端石砚，龙涎三炷博山炉。",
+   "曲沼鱼多，可使渔人结网；平田兔少，漫劳耕者守株。"
+  ],
+  "note": [
+   "贤xian2 对dui4 圣sheng4 智zhi4 对dui4 愚yu2 傅fu4 粉fen3 对dui4 施shi1 朱zhu1",
+   "名ming2 缰jiang1 对dui4 利li4 锁suo3 挈qie4 榼ke1 对dui4 提ti2 壶hu2",
+   "鸠jiu1 哺bu3 子zi0 燕yan4 调diao4 雏chu2 石shi2 帐zhang4 对dui4 郇xun2 厨chu2",
+   "烟yan1 轻qing1 笼long2 岸an4 柳liu3 风feng1 急ji2 撼han4 庭ting2 梧wu2",
+   "鸜qu2 眼yan3 一yi4 方fang1 端duan1 石shi2 砚yan4 龙long2 涎xian2 三san1 炷zhu4 博bo2 山shan1 炉lu2",
+   "曲qu1 沼zhao3 鱼yu2 多duo1 可ke3 使shi3 渔yu2 人ren2 结jie2 网wang3 平ping2 田tian2 兔tu4 少shao3 漫man4 劳lao2 耕geng1 者zhe3 守shou3 株zhu1"
+  ],
+  "table": {
+   "郇": {
+    "线谱": "xun2",
+    "默认": "huan2",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
+ },
+ "021": {
+  "title": "七虞 · 下",
+  "read": [
+   "秦对赵，越对吴，钓客对耕夫。",
+   "箕裘对杖履，杞梓对桑榆。",
+   "天欲晓，日将晡，狡兔对妖狐。",
+   "读书甘刺股，煮粥惜焚须。",
+   "韩信武能平四海，左思文足赋三都。",
+   "嘉遁幽人，适志竹篱茅舍；胜游公子，玩情柳陌花衢。"
+  ],
+  "note": [
+   "秦qin2 对dui4 赵zhao4 越yue4 对dui4 吴wu2 钓diao4 客ke4 对dui4 耕geng1 夫fu1",
+   "箕ji1 裘qiu2 对dui4 杖zhang4 履lv3 杞qi3 梓zi3 对dui4 桑sang1 榆yu2",
+   "天tian1 欲yu4 晓xiao3 日ri4 将jiang1 晡bu1 狡jiao3 兔tu4 对dui4 妖yao1 狐hu2",
+   "读du2 书shu1 甘gan1 刺ci4 股gu3 煮zhu3 粥zhou1 惜xi1 焚fen2 须xu1",
+   "韩han2 信xin4 武wu3 能neng2 平ping2 四si4 海hai3 左zuo3 思si1 文wen2 足zu2 赋fu4 三san1 都dou1",
+   "嘉jia1 遁dun4 幽you1 人ren2 适shi4 志zhi4 竹zhu2 篱li2 茅mao2 舍she4 胜sheng4 游you2 公gong1 子zi0 玩wan2 情qing2 柳liu3 陌mo4 花hua1 衢qu2"
+  ],
+  "table": {
+   "舍": {
+    "线谱": "she4",
+    "默认": "she3",
+    "换": null,
+    "why": "待验：先单句探针，回读不对才换"
+   }
+  }
  }
 }
