@@ -113,7 +113,7 @@
 <path d="M 650.5 810.0 L 746.5 770.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="650.5" cy="810.0" r="2.6" fill="#9b2d20"/>
 <circle cx="746.5" cy="770.0" r="2.6" fill="#9b2d20"/>
-<text x="698.5" y="892" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>lǘ</text>
+<text x="698.5" y="892" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>lú</text>
 <rect x="634.5" y="910.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
 <line x1="698.5" y1="913.0" x2="698.5" y2="1035.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
 <line x1="637.5" y1="974.0" x2="759.5" y2="974.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>

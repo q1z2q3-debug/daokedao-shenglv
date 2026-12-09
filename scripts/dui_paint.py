@@ -8508,6 +8508,30 @@ def lessons():
             (equinox_solstice, "春分夏至", wings_hair, "双凤九牛"),
             (hat_robe, "牧笠征袍", yuan_hong, "鹓鸿之序"),
         ]),
+        85: ("十四盐 · 上", "下平十四盐", "上", [
+            (duo(lambda d, b: rabbit(d, b, moon=True), crescent), "玉兔 · 银蟾",
+             duo(wine_house, scroll), "醉侯 · 诗史"),
+            (duo(rain, cloud), "风飁飁 · 雨绵绵",
+             duo(peach_branch, bud), "李苦 · 瓜甜"),
+            (duo(w_curtains, lambda d, b: wine_house(d, b)), "锦帐 · 青帘",
+             duo(sword, wine_house, sun, crescent), "横槊赋诗 · 两曜迭明"),
+        ]),
+        86: ("十四盐 · 中", "下平十四盐", "中", [
+            (duo(egret_shore, lotus_fish), "鹭立 · 鱼潜",
+             duo(coral, jade_bi), "探珠 · 献玉"),
+            (duo(bud, ice_floes), "玉屑饭 · 水晶盐",
+             duo(sword, grass_root), "手剑 · 腰镰"),
+            (duo(lambda d, b: swallow(d, b, 0.5, 0.42), pagoda), "燕巢依邃阁 · 蛛网挂虚檐",
+             duo(go_board, crescent, waves), "弈棋第一 · 春波夜月"),
+        ]),
+        87: ("十四盐 · 下", "下平十四盐", "下", [
+            (duo(alley, crowd_door), "市井 · 闾阎",
+             duo(thorn_hairpin, seal_ribbon), "投簪 · 结绶"),
+            (duo(hua_zhu, w_two_fig), "绣幕珠帘 · 石碏江淹",
+             duo(star_north, wine_house), "宵征肃肃 · 夜饮厌厌"),
+            (duo(w_two_fig, stele), "心褊戚戚 · 礼多谦谦",
+             duo(scroll, tortoise_shell), "三百五篇 · 六十四卦"),
+        ]),
         82: ("十三覃 · 上", "下平十三覃", "上", [
             (duo(coins, lambda d, b: flag(d, b, kind="jing")), "千百两三 · 地北天南",
              duo(pagoda, incense_burner), "佛堂仙洞 · 道院禅庵"),
@@ -8751,6 +8775,20 @@ def w_two_fig(d, box):
     figure(d, box, 0.700, 0.800, 0.54, robe=WASH["olive"], hat=True)
     for cx in (0.300, 0.700):
         line(d, box, [(cx, 0.560), (cx - 0.026, 0.500)], col=(196, 190, 172), w=1, a=160)
+
+
+def w_curtains(d, box):
+    """画堂锦帐（暖）对酒市青帘（冷）。"""
+    line(d, box, [(0.06, 0.790), (0.94, 0.790)], col=INK2, w=1, a=150)
+    for i, (x0, col) in enumerate(((0.070, (200, 150, 140)), (0.520, (150, 178, 190)))):
+        x1 = x0 + 0.380
+        poly(d, box, [(x0, 0.230), (x1, 0.230), (x1 - 0.030, 0.300), (x0 + 0.030, 0.300)],
+             fill=(col[0] - 16, col[1] - 16, col[2] - 16), outline=(col[0] - 50, col[1] - 50, col[2] - 50), w=2, a=216)
+        n = 7
+        w_ = (x1 - x0) / n
+        for k in range(n):
+            line(d, box, [(x0 + w_ * k + 0.004, 0.302), (x0 + w_ * k + 0.004, 0.660)], col=(col[0], col[1], col[2]), w=3, a=210)
+        line(d, box, [(x0 - 0.006, 0.296), (x1 + 0.006, 0.296)], col=(150, 130, 110), w=2, a=200)
 
 
 
