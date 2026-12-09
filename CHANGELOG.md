@@ -1,3 +1,9 @@
+## v0.30.1 · 一先三课重录与安装包重出
+
+- 046–048 由单音色改男女对读重录重装（69.8／78.3／74.7 s）。
+- 补《注音-073-090.md》与验收表（十一尤至十五咸）。
+- 重出 APK（versionCode 30001），书库 docs/dl 与总站同步换新。
+
 ## v0.30.0 · 安卓安装包与发布收尾
 
 - 出包 `daokedao-shenglv-v0.30.0.apk`（62.7 MB，`com.runze.daokedaoshenglv`，versionCode 30000，release 签 `ab46bead…`）：
