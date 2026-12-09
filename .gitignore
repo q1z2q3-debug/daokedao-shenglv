@@ -5,3 +5,4 @@ __pycache__/
 dist/apk-*/
 dist/*.apk
 !docs/dl/*.apk
+!apk/versions/*.apk
