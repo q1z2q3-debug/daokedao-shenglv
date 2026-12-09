@@ -2,3 +2,5 @@
 音频/*.wav
 音频/中间/
 __pycache__/
+dist/apk-*/
+dist/*.apk

@@ -678,6 +678,27 @@ def build_lesson(d):
     return svgpath
 
 
+
+def apk_block():
+    """安卓安装包下载块；包不存在则返回空串（重灌资产时会剥掉标记段）。"""
+    import glob, hashlib
+    files = sorted(glob.glob(os.path.join(DOCS, "dl", "daokedao-shenglv-v*.apk")))
+    if not files:
+        return ""
+    f = files[-1]
+    name = os.path.basename(f)
+    size = os.path.getsize(f) / 1048576.0
+    h = hashlib.sha256(open(f, "rb").read()).hexdigest()
+    return f"""<!-- apk-dl:start -->
+<div class="apkdl">
+  <p class="t">安卓安装包（离线全卷 · 九十课随身）</p>
+  <p class="f"><a href="dl/{name}">{name}</a> · {size:.1f} MB · 零权限、断网可读</p>
+  <p class="s">SHA-256 {h}</p>
+</div>
+<!-- apk-dl:end -->
+"""
+
+
 def index_page(lessons):
     done = {d["no"]: d for d in lessons}
     vols = {}
@@ -740,6 +761,7 @@ def index_page(lessons):
   <tr><td class="k">四</td><td>认出颜色与数</td><td>绿、红、白、黑；三尺、六钧、两岸、一园。先认看得见的。</td></tr>
 </table>
 
+{apk_block()}
 <footer><span>{BOOK}</span><span>三十韵九十课 · 一韵三段，一段一课</span></footer>
 </div>
 </body></html>
