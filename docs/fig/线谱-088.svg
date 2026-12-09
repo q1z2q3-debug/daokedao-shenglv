@@ -258,10 +258,10 @@
 <line x1="523.5" y1="1933.0" x2="523.5" y2="2055.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
 <line x1="462.5" y1="1994.0" x2="584.5" y2="1994.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
 <text x="523.5" y="2027.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">睍</text>
-<path d="M 662.5 1790.0 L 734.5 1870.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="662.5" cy="1790.0" r="2.6" fill="#9b2d20"/>
-<circle cx="734.5" cy="1870.0" r="2.6" fill="#9b2d20"/>
-<text x="698.5" y="1912" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>huàn</text>
+<path d="M 662.5 1850.0 L 692.7 1870.0 L 734.5 1810.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="662.5" cy="1850.0" r="2.6" fill="#9b2d20"/>
+<circle cx="734.5" cy="1810.0" r="2.6" fill="#9b2d20"/>
+<text x="698.5" y="1912" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>huǎn</text>
 <rect x="634.5" y="1930.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
 <line x1="698.5" y1="1933.0" x2="698.5" y2="2055.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
 <line x1="637.5" y1="1994.0" x2="759.5" y2="1994.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
