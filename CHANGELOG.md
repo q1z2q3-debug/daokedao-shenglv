@@ -1,3 +1,10 @@
+## v0.30.0 · 安卓安装包与发布收尾
+
+- 出包 `daokedao-shenglv-v0.30.0.apk`（62.7 MB，`com.runze.daokedaoshenglv`，versionCode 30000，release 签 `ab46bead…`）：
+  badging／dex 类名／占位符／签名 v1-v3／zipalign 4 字节／断链 0 全过。
+- 书库挂下载：`docs/dl/` 放包与 `SHA256SUMS.txt`（91fdc920…），首页 `apk-dl` 块直链。
+- Release `apk-v0.30.0` 附包；总站「声律启蒙」卡片＋二维码上线。
+
 ## v0.30.0 · 十五咸收卷（全卷九十课齐）
 
 - 十五咸三段 088–090 全交付：对图 `配图/lesson088–090.png`、`docs/img/088–090.jpg`、
